@@ -1,2677 +1,3007 @@
 {
   "nifty": {},
   "summary": {
-    "totalRows": 3785,
-    "activeRows": 3785,
-    "gainers": 1441,
-    "losers": 2217,
-    "unchanged": 127,
-    "advanceDeclineRatio": 0.65,
-    "breadthPct": 38.1,
-    "totalMarketValue": 908253930080.0,
-    "meanChangePct": -0.29,
-    "medianChangePct": -0.32,
-    "stdChangePct": 2.8,
-    "p10Change": -2.9,
-    "p90Change": 2.3
+    "totalRows": 3801,
+    "activeRows": 3801,
+    "gainers": 805,
+    "losers": 2886,
+    "unchanged": 110,
+    "advanceDeclineRatio": 0.28,
+    "breadthPct": 21.2,
+    "totalMarketValue": 1509278828600.0,
+    "meanChangePct": -1.64,
+    "medianChangePct": -1.43,
+    "stdChangePct": 2.97,
+    "p10Change": -4.9,
+    "p90Change": 1.06
   },
   "circuits": {
-    "upperCircuitCount": 234,
-    "lowerCircuitCount": 260,
+    "upperCircuitCount": 177,
+    "lowerCircuitCount": 383,
     "upperCircuitStocks": [
       {
-        "security": "SGBJUN27",
-        "close": 12494.99,
-        "changePct": 0.89
+        "security": "736PFCL28",
+        "close": 1016.0,
+        "changePct": 0.05
       },
       {
-        "security": "SGBJUL27",
-        "close": 12450.0,
-        "changePct": 0.4
+        "security": "830PFCL27",
+        "close": 1019.0,
+        "changePct": 0.1
       },
       {
-        "security": "SGBAUG27",
-        "close": 12400.0,
-        "changePct": 0.21
+        "security": "851HUDCO28",
+        "close": 1080.0,
+        "changePct": 2.81
       },
       {
-        "security": "SGBSEP27",
-        "close": 12400.0,
-        "changePct": 0.16
-      },
-      {
-        "security": "SGBFEB28IX",
-        "close": 12405.0,
-        "changePct": 0.42
-      },
-      {
-        "security": "360ONE",
-        "close": 1295.0,
-        "changePct": 1.97
-      },
-      {
-        "security": "734IRFC28",
-        "close": 1030.0,
-        "changePct": 0.98
-      },
-      {
-        "security": "735NABAR31",
-        "close": 1145.0,
-        "changePct": 0.45
-      },
-      {
-        "security": "892NHPC33",
-        "close": 1278.0,
-        "changePct": 0.03
+        "security": "879NHPC28",
+        "close": 1121.26,
+        "changePct": 0.18
       },
       {
         "security": "AGUL",
-        "close": 73.8,
-        "changePct": 4.98
-      },
-      {
-        "security": "ABAN",
-        "close": 12.14,
-        "changePct": 4.93
-      },
-      {
-        "security": "ABMINTLLTD",
-        "close": 40.0,
-        "changePct": 4.14
-      },
-      {
-        "security": "ADISOFT",
-        "close": 236.0,
-        "changePct": 3.1
-      },
-      {
-        "security": "AUSL",
-        "close": 20.55,
-        "changePct": 4.85
-      },
-      {
-        "security": "AEL120126",
-        "close": 1048.1,
-        "changePct": 0.06
-      },
-      {
-        "security": "AEL1212026",
-        "close": 1073.09,
-        "changePct": 0.51
-      },
-      {
-        "security": "0AEL29",
-        "close": 1025.0,
-        "changePct": 2.5
-      },
-      {
-        "security": "0AEL31",
-        "close": 1010.0,
-        "changePct": 1.0
-      },
-      {
-        "security": "860AEL28",
-        "close": 1019.0,
-        "changePct": 1.8
-      },
-      {
-        "security": "895AEL27",
-        "close": 1049.0,
-        "changePct": 1.27
-      },
-      {
-        "security": "AESTHETIK",
-        "close": 68.0,
-        "changePct": 0.07
-      },
-      {
-        "security": "114AFIL28A",
-        "close": 9997.9,
-        "changePct": 0.03
-      },
-      {
-        "security": "1150AFIL29",
-        "close": 9937.0,
-        "changePct": 0.34
-      },
-      {
-        "security": "12AFIL27A",
-        "close": 10017.57,
-        "changePct": 0.01
-      },
-      {
-        "security": "AGASTYAEN",
-        "close": 37.78,
-        "changePct": 4.97
-      },
-      {
-        "security": "AIRPRO",
-        "close": 68.35,
-        "changePct": 9.98
-      },
-      {
-        "security": "AMCL",
-        "close": 445.0,
-        "changePct": 0.23
-      },
-      {
-        "security": "AISL",
-        "close": 37.0,
-        "changePct": 0.27
-      },
-      {
-        "security": "ANMOL",
-        "close": 11.27,
-        "changePct": 9.95
-      },
-      {
-        "security": "ANSALAPI",
-        "close": 4.25,
-        "changePct": 1.92
-      },
-      {
-        "security": "APSISAERO",
-        "close": 630.45,
-        "changePct": 2.0
-      },
-      {
-        "security": "ARISTO",
-        "close": 117.0,
-        "changePct": 3.08
-      },
-      {
-        "security": "ARMOUR",
-        "close": 22.9,
-        "changePct": 4.09
-      },
-      {
-        "security": "ASSAMENT",
-        "close": 817.0,
-        "changePct": 4.74
-      },
-      {
-        "security": "ATLPP",
-        "close": 8.9,
-        "changePct": 9.74
-      },
-      {
-        "security": "AVIENCE",
-        "close": 233.85,
-        "changePct": 0.8
-      },
-      {
-        "security": "BAFNAPH",
-        "close": 634.0,
-        "changePct": 1.97
-      },
-      {
-        "security": "BARFLEX",
-        "close": 52.0,
-        "changePct": 5.58
-      },
-      {
-        "security": "BHADORA",
-        "close": 94.0,
-        "changePct": 1.9
-      },
-      {
-        "security": "BHAGYANGR",
-        "close": 53.2,
-        "changePct": 4.99
-      },
-      {
-        "security": "BPCL",
-        "close": 293.3,
-        "changePct": 0.17
-      },
-      {
-        "security": "BHARTIARTL",
-        "close": 1954.0,
-        "changePct": 0.39
-      },
-      {
-        "security": "BIRLAPREC",
-        "close": 58.58,
-        "changePct": 9.99
-      },
-      {
-        "security": "GSEC10ABSL",
-        "close": 112.65,
-        "changePct": 0.53
-      },
-      {
-        "security": "BNAGROCHEM",
-        "close": 10.43,
-        "changePct": 4.93
-      },
-      {
-        "security": "863IRFC29",
-        "close": 1127.99,
-        "changePct": 0.09
-      },
-      {
-        "security": "BRACEPORT",
-        "close": 98.5,
-        "changePct": 4.73
-      },
-      {
-        "security": "CPS",
-        "close": 930.0,
-        "changePct": 3.33
-      },
-      {
-        "security": "CAMLIN-RE1",
-        "close": 0.03,
-        "changePct": 50.0
-      },
-      {
-        "security": "CUDML",
-        "close": 96.0,
-        "changePct": 15.73
-      },
-      {
-        "security": "1050CHI36",
-        "close": 104648.9,
-        "changePct": 0.05
-      },
-      {
-        "security": "CLCIND",
-        "close": 65.99,
-        "changePct": 5.0
-      },
-      {
-        "security": "COFORGE",
-        "close": 2248.0,
-        "changePct": 1.17
-      },
-      {
-        "security": "CFEL",
-        "close": 30.8,
-        "changePct": 3.53
-      },
-      {
-        "security": "CURIS",
-        "close": 153.85,
-        "changePct": 5.67
-      },
-      {
-        "security": "DHANLAXMI",
-        "close": 26.95,
-        "changePct": 3.65
-      },
-      {
-        "security": "DTL",
-        "close": 115.0,
-        "changePct": 6.48
-      },
-      {
-        "security": "DSKULKARNI",
-        "close": 77.54,
-        "changePct": 2.0
-      },
-      {
-        "security": "EMKAYTOOLS",
-        "close": 93.9,
-        "changePct": 0.43
-      },
-      {
-        "security": "EMUDHRA",
-        "close": 619.75,
-        "changePct": 5.0
-      },
-      {
-        "security": "111ESFB31",
-        "close": 102399.0,
-        "changePct": 0.1
-      },
-      {
-        "security": "EUROTEXIND",
-        "close": 15.76,
-        "changePct": 5.0
-      },
-      {
-        "security": "FASCINATE",
-        "close": 145.0,
-        "changePct": 0.35
-      },
-      {
-        "security": "FOCE",
-        "close": 570.0,
-        "changePct": 3.64
-      },
-      {
-        "security": "FORCAS",
-        "close": 189.45,
-        "changePct": 3.36
-      },
-      {
-        "security": "GRCL",
-        "close": 640.0,
-        "changePct": 0.16
-      },
-      {
-        "security": "GLOBALE",
-        "close": 9.32,
-        "changePct": 0.54
-      },
-      {
-        "security": "620GS2029",
-        "close": 100.29,
-        "changePct": 0.29
-      },
-      {
-        "security": "603GS2029",
-        "close": 99.6,
-        "changePct": 0.04
-      },
-      {
-        "security": "654GS2032",
-        "close": 99.8,
-        "changePct": 0.91
-      },
-      {
-        "security": "668GS2033",
-        "close": 99.11,
-        "changePct": 0.83
-      },
-      {
-        "security": "679GS2034",
-        "close": 97.09,
-        "changePct": 0.02
-      },
-      {
-        "security": "695GS2061",
-        "close": 92.79,
-        "changePct": 2.64
-      },
-      {
-        "security": "717GS2030",
-        "close": 104.0,
-        "changePct": 2.72
-      },
-      {
-        "security": "721GS2036",
-        "close": 100.0,
-        "changePct": 0.05
-      },
-      {
-        "security": "723GS2039",
-        "close": 100.9,
-        "changePct": 1.56
-      },
-      {
-        "security": "726GS2032",
-        "close": 102.61,
-        "changePct": 0.1
-      },
-      {
-        "security": "736GS2052",
-        "close": 100.95,
-        "changePct": 2.34
-      },
-      {
-        "security": "746GS2073",
-        "close": 98.9,
-        "changePct": 1.42
-      },
-      {
-        "security": "750GS2056",
-        "close": 100.0,
-        "changePct": 1.68
-      },
-      {
-        "security": "668GS2031",
-        "close": 102.25,
-        "changePct": 3.61
-      },
-      {
-        "security": "706GS2046",
-        "close": 107.0,
-        "changePct": 0.47
-      },
-      {
-        "security": "897GS2030",
-        "close": 109.72,
-        "changePct": 5.0
-      },
-      {
-        "security": "182D200527",
-        "close": 97.5,
-        "changePct": 0.52
-      },
-      {
-        "security": "182D290427",
-        "close": 98.0,
-        "changePct": 0.94
-      },
-      {
-        "security": "91D110227",
-        "close": 99.2,
-        "changePct": 0.71
-      },
-      {
-        "security": "GRAPHISAD",
-        "close": 25.0,
-        "changePct": 2.04
-      },
-      {
-        "security": "HALEOSLABS",
-        "close": 1923.9,
-        "changePct": 5.0
-      },
-      {
-        "security": "WHITEFORCE",
-        "close": 30.0,
-        "changePct": 15.38
-      },
-      {
-        "security": "920HFL30",
-        "close": 107411.9,
-        "changePct": 0.02
-      },
-      {
-        "security": "HGSINDIALT",
-        "close": 138.95,
-        "changePct": 2.93
-      },
-      {
-        "security": "HIGREEN",
-        "close": 115.45,
-        "changePct": 0.09
-      },
-      {
-        "security": "HPTL",
-        "close": 718.55,
-        "changePct": 0.5
-      },
-      {
-        "security": "HVAX",
-        "close": 505.0,
-        "changePct": 1.0
-      },
-      {
-        "security": "ICICIGI",
-        "close": 1705.0,
-        "changePct": 2.35
-      },
-      {
-        "security": "IDENTICAL",
-        "close": 14.0,
-        "changePct": 1.82
-      },
-      {
-        "security": "870IIFL28",
-        "close": 1062.41,
-        "changePct": 1.67
-      },
-      {
-        "security": "IIFL06326",
-        "close": 1040.0,
-        "changePct": 5.07
-      },
-      {
-        "security": "IIFL060326",
-        "close": 1058.0,
-        "changePct": 0.76
-      },
-      {
-        "security": "INFLUX",
-        "close": 275.0,
-        "changePct": 1.33
-      },
-      {
-        "security": "INFOLLION",
-        "close": 143.05,
-        "changePct": 1.45
-      },
-      {
-        "security": "925ISF29",
-        "close": 9870.5,
-        "changePct": 0.03
-      },
-      {
-        "security": "950ISF27A",
-        "close": 99999.99,
-        "changePct": 0.0
-      },
-      {
-        "security": "KALYANIFRG",
-        "close": 890.15,
-        "changePct": 5.0
-      },
-      {
-        "security": "KATARIA",
-        "close": 155.0,
-        "changePct": 2.65
-      },
-      {
-        "security": "KEI",
-        "close": 3550.0,
-        "changePct": 2.31
-      },
-      {
-        "security": "KHERIAAUTO",
-        "close": 94.0,
-        "changePct": 3.24
-      },
-      {
-        "security": "KONSTELEC",
-        "close": 31.2,
-        "changePct": 2.3
-      },
-      {
-        "security": "KONTOR",
-        "close": 43.0,
-        "changePct": 3.49
-      },
-      {
-        "security": "KSR",
-        "close": 30.25,
-        "changePct": 5.0
-      },
-      {
-        "security": "LTF",
-        "close": 270.1,
-        "changePct": 1.41
-      },
-      {
-        "security": "LICI",
-        "close": 403.6,
-        "changePct": 0.4
-      },
-      {
-        "security": "LUPIN",
-        "close": 2122.8,
-        "changePct": 0.59
-      },
-      {
-        "security": "MAGSON",
-        "close": 171.0,
-        "changePct": 6.91
-      },
-      {
-        "security": "MARC",
-        "close": 115.0,
-        "changePct": 16.4
-      },
-      {
-        "security": "MARUSHIKA",
-        "close": 103.8,
-        "changePct": 4.95
-      },
-      {
-        "security": "MASKINVEST",
-        "close": 167.07,
-        "changePct": 20.0
-      },
-      {
-        "security": "METROGLOBL",
-        "close": 118.99,
-        "changePct": 5.22
-      },
-      {
-        "security": "MORARJEE",
-        "close": 4.27,
-        "changePct": 4.91
-      },
-      {
-        "security": "MOTISONS",
-        "close": 7.82,
-        "changePct": 9.99
-      },
-      {
-        "security": "MOXSH",
-        "close": 99.5,
-        "changePct": 4.79
-      },
-      {
-        "security": "MUNISH",
-        "close": 54.8,
-        "changePct": 5.38
-      },
-      {
-        "security": "NEOCHEM",
-        "close": 93.0,
-        "changePct": 5.08
-      },
-      {
-        "security": "CBAZAAR",
-        "close": 6.6,
-        "changePct": 4.76
-      },
-      {
-        "security": "NEWJAISA",
-        "close": 17.0,
-        "changePct": 3.03
-      },
-      {
-        "security": "NFPSAMPOOR",
-        "close": 18.5,
-        "changePct": 4.82
-      },
-      {
-        "security": "NIDAN",
-        "close": 12.85,
-        "changePct": 3.63
-      },
-      {
-        "security": "PSRAJ",
-        "close": 39.5,
-        "changePct": 4.91
-      },
-      {
-        "security": "PALASHSECU",
-        "close": 78.4,
-        "changePct": 1.41
-      },
-      {
-        "security": "PARAMATRIX",
-        "close": 61.0,
-        "changePct": 10.91
-      },
-      {
-        "security": "PSFL",
-        "close": 21.0,
-        "changePct": 7.14
-      },
-      {
-        "security": "1025PATE28",
-        "close": 100000.0,
-        "changePct": 0.4
-      },
-      {
-        "security": "POLICYBZR",
-        "close": 1264.9,
-        "changePct": 2.09
-      },
-      {
-        "security": "PCCL",
-        "close": 374.85,
-        "changePct": 4.42
-      },
-      {
-        "security": "920PFL28",
-        "close": 1032.0,
-        "changePct": 0.1
-      },
-      {
-        "security": "POLYSIL",
-        "close": 37.35,
-        "changePct": 4.92
-      },
-      {
-        "security": "POLYSPIN",
-        "close": 29.94,
-        "changePct": 6.02
-      },
-      {
-        "security": "PRAMARA",
-        "close": 83.35,
-        "changePct": 1.89
-      },
-      {
-        "security": "PROLIFE",
-        "close": 65.05,
-        "changePct": 0.08
-      },
-      {
-        "security": "PROV",
-        "close": 2150.0,
-        "changePct": 1.9
-      },
-      {
-        "security": "QUINTEGRA",
-        "close": 6.68,
-        "changePct": 1.98
-      },
-      {
-        "security": "QVCEL",
-        "close": 22.8,
-        "changePct": 4.83
-      },
-      {
-        "security": "RAJRILTD",
-        "close": 22.32,
-        "changePct": 1.96
-      },
-      {
-        "security": "RAJTV",
-        "close": 8.61,
-        "changePct": 5.0
-      },
-      {
-        "security": "ARENTERP",
-        "close": 28.73,
-        "changePct": 4.97
-      },
-      {
-        "security": "RAJPUTANA",
-        "close": 218.35,
-        "changePct": 5.05
-      },
-      {
-        "security": "RAVITA",
-        "close": 90.0,
-        "changePct": 0.11
-      },
-      {
-        "security": "RFBL",
-        "close": 173.55,
-        "changePct": 4.99
-      },
-      {
-        "security": "ROCKINGDCE",
-        "close": 173.8,
-        "changePct": 3.54
-      },
-      {
-        "security": "ROXHITECH",
-        "close": 52.6,
-        "changePct": 1.94
-      },
-      {
-        "security": "SVGLOBAL",
-        "close": 135.89,
-        "changePct": 4.53
-      },
-      {
-        "security": "879SCL30",
-        "close": 91200.0,
-        "changePct": 20.0
-      },
-      {
-        "security": "955SCL35",
-        "close": 985.59,
-        "changePct": 0.02
-      },
-      {
-        "security": "965SCL30",
-        "close": 1019.62,
-        "changePct": 0.95
-      },
-      {
-        "security": "747GJ28",
-        "close": 102.47,
-        "changePct": 1.33
-      },
-      {
-        "security": "777MN38",
-        "close": 99.0,
-        "changePct": 0.51
-      },
-      {
-        "security": "748UP40",
-        "close": 95.32,
-        "changePct": 3.25
-      },
-      {
-        "security": "811UP38",
-        "close": 97.05,
-        "changePct": 0.05
-      },
-      {
-        "security": "935LTF29",
-        "close": 1145.0,
-        "changePct": 2.23
-      },
-      {
-        "security": "IIFLZC28A",
-        "close": 1387.8,
-        "changePct": 1.67
-      },
-      {
-        "security": "1003ISFL28",
-        "close": 1001.01,
-        "changePct": 0.0
-      },
-      {
-        "security": "1015SCL28",
-        "close": 691.1,
-        "changePct": 19.98
-      },
-      {
-        "security": "1015SCL29B",
-        "close": 1030.0,
-        "changePct": 0.59
-      },
-      {
-        "security": "888SCL25E",
-        "close": 945.0,
-        "changePct": 18.12
-      },
-      {
-        "security": "965SCL25F",
-        "close": 703.5,
-        "changePct": 0.21
-      },
-      {
-        "security": "1040UCL27B",
-        "close": 995.71,
-        "changePct": 2.33
-      },
-      {
-        "security": "1003SFIL28",
-        "close": 439.7,
-        "changePct": 3.22
-      },
-      {
-        "security": "1119NFL27",
-        "close": 1094.99,
-        "changePct": 1.11
-      },
-      {
-        "security": "769IGT28",
-        "close": 1019.0,
-        "changePct": 2.41
-      },
-      {
-        "security": "79IGT28",
-        "close": 1045.0,
-        "changePct": 1.46
-      },
-      {
-        "security": "82IGT31",
-        "close": 1049.0,
-        "changePct": 0.12
-      },
-      {
-        "security": "865IFL28",
-        "close": 977.16,
-        "changePct": 0.22
-      },
-      {
-        "security": "89IHFL29",
-        "close": 979.88,
-        "changePct": 2.61
-      },
-      {
-        "security": "925SCL29A",
-        "close": 992.0,
-        "changePct": 1.22
-      },
-      {
-        "security": "935MOFSL29",
-        "close": 1072.0,
-        "changePct": 0.09
-      },
-      {
-        "security": "97MOFSL34",
-        "close": 1129.0,
-        "changePct": 1.71
-      },
-      {
-        "security": "971SCL29B",
-        "close": 1010.4,
-        "changePct": 1.04
-      },
-      {
-        "security": "985SFIL28",
-        "close": 414.7,
-        "changePct": 1.15
-      },
-      {
-        "security": "99SCL27",
-        "close": 1052.8,
-        "changePct": 0.2
-      },
-      {
-        "security": "CIFCZC28",
-        "close": 1289.86,
-        "changePct": 2.13
-      },
-      {
-        "security": "84TCHF28",
-        "close": 1105.0,
-        "changePct": 0.64
-      },
-      {
-        "security": "97SFL29",
-        "close": 1140.0,
-        "changePct": 0.88
-      },
-      {
-        "security": "985ECL28",
-        "close": 1028.99,
-        "changePct": 0.58
-      },
-      {
-        "security": "SECURKLOUD",
-        "close": 12.3,
-        "changePct": 4.95
-      },
-      {
-        "security": "905LTF27",
-        "close": 1075.0,
-        "changePct": 1.03
-      },
-      {
-        "security": "865TCAPS27",
-        "close": 1032.99,
-        "changePct": 0.34
-      },
-      {
-        "security": "SHEEL",
-        "close": 53.75,
-        "changePct": 4.98
-      },
-      {
-        "security": "SHREEDHAR",
-        "close": 197.0,
-        "changePct": 0.51
-      },
-      {
-        "security": "SHETHJI",
-        "close": 149.95,
-        "changePct": 1.15
-      },
-      {
-        "security": "SHREMINVIT",
-        "close": 100.5,
-        "changePct": 0.5
-      },
-      {
-        "security": "SHBAJRG",
-        "close": 155.0,
-        "changePct": 0.4
-      },
-      {
-        "security": "SHRITECH",
-        "close": 60.6,
-        "changePct": 2.8
-      },
-      {
-        "security": "VASUPRADA",
-        "close": 90.3,
-        "changePct": 0.02
-      },
-      {
-        "security": "SHUBHLAXMI",
-        "close": 13.7,
-        "changePct": 3.01
-      },
-      {
-        "security": "SHUBHSHREE",
-        "close": 237.6,
-        "changePct": 3.3
-      },
-      {
-        "security": "SITINET",
-        "close": 0.21,
-        "changePct": 5.0
-      },
-      {
-        "security": "SKYTECH",
-        "close": 19.4,
-        "changePct": 4.86
-      },
-      {
-        "security": "SOLARINDS",
-        "close": 19880.0,
-        "changePct": 1.02
-      },
-      {
-        "security": "SONAL",
-        "close": 72.31,
-        "changePct": 0.12
-      },
-      {
-        "security": "SPECTRAA",
-        "close": 239.0,
-        "changePct": 0.17
-      },
-      {
-        "security": "STARTECK",
-        "close": 238.0,
-        "changePct": 0.16
-      },
-      {
-        "security": "SUPTANERY",
-        "close": 8.27,
-        "changePct": 4.95
-      },
-      {
-        "security": "SUPREMEENG",
-        "close": 7.73,
+        "close": 77.4,
         "changePct": 4.88
       },
       {
-        "security": "SWASTIK",
-        "close": 17.3,
-        "changePct": 4.85
-      },
-      {
-        "security": "TAC",
-        "close": 321.95,
-        "changePct": 4.99
-      },
-      {
-        "security": "TNTELE",
-        "close": 9.28,
-        "changePct": 2.88
-      },
-      {
-        "security": "TECHD",
-        "close": 784.95,
-        "changePct": 5.0
-      },
-      {
-        "security": "TEJA",
-        "close": 204.5,
-        "changePct": 0.34
-      },
-      {
-        "security": "TERAI",
-        "close": 114.95,
-        "changePct": 4.62
-      },
-      {
-        "security": "THAKDEV",
-        "close": 122.0,
-        "changePct": 4.27
-      },
-      {
-        "security": "TIERAMET",
-        "close": 208.3,
-        "changePct": 19.99
-      },
-      {
-        "security": "TIJARIA",
-        "close": 6.24,
-        "changePct": 20.0
-      },
-      {
-        "security": "TRANSWIND",
-        "close": 11.85,
-        "changePct": 4.87
-      },
-      {
-        "security": "TRENT",
-        "close": 3264.0,
-        "changePct": 1.65
-      },
-      {
-        "security": "TBZ",
-        "close": 561.25,
-        "changePct": 4.99
-      },
-      {
-        "security": "TRU",
-        "close": 4.74,
-        "changePct": 4.87
-      },
-      {
-        "security": "TVVISION",
-        "close": 1.23,
-        "changePct": 4.24
-      },
-      {
-        "security": "UNIVPHOTO",
-        "close": 688.5,
-        "changePct": 2.0
-      },
-      {
-        "security": "IIFLZC28C",
-        "close": 1666.0,
-        "changePct": 1.28
-      },
-      {
-        "security": "URBAN",
-        "close": 72.05,
-        "changePct": 0.07
-      },
-      {
-        "security": "VLINFRA",
-        "close": 18.45,
-        "changePct": 4.24
-      },
-      {
-        "security": "VALUE360",
-        "close": 101.85,
-        "changePct": 5.0
-      },
-      {
-        "security": "12VCCL28",
-        "close": 98150.01,
-        "changePct": 0.0
-      },
-      {
-        "security": "VPFL",
-        "close": 52.35,
+        "security": "AAKAAR",
+        "close": 59.8,
         "changePct": 4.91
       },
       {
-        "security": "VIAZ",
-        "close": 98.0,
-        "changePct": 0.51
+        "security": "78ABCL33",
+        "close": 1055.0,
+        "changePct": 3.43
       },
       {
-        "security": "VIJAYPD",
-        "close": 71.4,
-        "changePct": 5.0
+        "security": "AEL170725",
+        "close": 1125.0,
+        "changePct": 2.27
       },
       {
-        "security": "VILINBIO",
-        "close": 42.65,
-        "changePct": 4.02
+        "security": "AEL1212026",
+        "close": 1075.0,
+        "changePct": 0.18
       },
       {
-        "security": "VMOBILE",
+        "security": "848AEL29",
+        "close": 1000.0,
+        "changePct": 0.09
+      },
+      {
+        "security": "862AEL31",
+        "close": 1015.0,
+        "changePct": 1.5
+      },
+      {
+        "security": "915AEL28",
+        "close": 1035.02,
+        "changePct": 0.0
+      },
+      {
+        "security": "930AEL30",
+        "close": 1048.0,
+        "changePct": 0.34
+      },
+      {
+        "security": "114AFIL28A",
+        "close": 10001.21,
+        "changePct": 0.03
+      },
+      {
+        "security": "115AFIL28A",
+        "close": 9950.0,
+        "changePct": 0.35
+      },
+      {
+        "security": "12AFIL27A",
+        "close": 10051.8,
+        "changePct": 0.34
+      },
+      {
+        "security": "12AFIL28",
+        "close": 10027.98,
+        "changePct": 0.43
+      },
+      {
+        "security": "AIRPRO",
+        "close": 75.15,
+        "changePct": 9.95
+      },
+      {
+        "security": "ANMOL",
+        "close": 12.39,
+        "changePct": 9.94
+      },
+      {
+        "security": "ANSALAPI",
+        "close": 4.33,
+        "changePct": 1.88
+      },
+      {
+        "security": "915APSBC30",
+        "close": 101096.52,
+        "changePct": 0.34
+      },
+      {
+        "security": "ARUNAYA",
+        "close": 12.8,
+        "changePct": 4.07
+      },
+      {
+        "security": "AUBANK",
+        "close": 978.8,
+        "changePct": 1.92
+      },
+      {
+        "security": "DMART",
+        "close": 3520.0,
+        "changePct": 3.24
+      },
+      {
+        "security": "BAFNAPH",
+        "close": 646.65,
+        "changePct": 2.0
+      },
+      {
+        "security": "BAJFINANCE",
+        "close": 1115.4,
+        "changePct": 2.3
+      },
+      {
+        "security": "BANKBARODA",
+        "close": 293.85,
+        "changePct": 1.15
+      },
+      {
+        "security": "GROWW",
+        "close": 253.88,
+        "changePct": 3.49
+      },
+      {
+        "security": "BIOCON",
+        "close": 448.4,
+        "changePct": 3.8
+      },
+      {
+        "security": "BIOPOL",
+        "close": 45.55,
+        "changePct": 4.71
+      },
+      {
+        "security": "BIRLALIQID",
+        "close": 1003.46,
+        "changePct": 0.03
+      },
+      {
+        "security": "863IRFC29",
+        "close": 1128.99,
+        "changePct": 0.09
+      },
+      {
+        "security": "888REC29",
+        "close": 1080.0,
+        "changePct": 0.64
+      },
+      {
+        "security": "BOSS",
         "close": 50.9,
+        "changePct": 3.04
+      },
+      {
+        "security": "CKKRETAIL",
+        "close": 35.0,
         "changePct": 4.95
       },
       {
-        "security": "VINYLINDIA",
-        "close": 270.0,
+        "security": "CAMLIN-RE1",
+        "close": 0.04,
+        "changePct": 33.33
+      },
+      {
+        "security": "1050CHI36",
+        "close": 104675.9,
+        "changePct": 0.03
+      },
+      {
+        "security": "CLCIND",
+        "close": 69.28,
+        "changePct": 4.99
+      },
+      {
+        "security": "DKEGL",
+        "close": 73.8,
+        "changePct": 9.99
+      },
+      {
+        "security": "DEEM",
+        "close": 48.1,
+        "changePct": 4.91
+      },
+      {
+        "security": "DSKULKARNI",
+        "close": 79.09,
+        "changePct": 2.0
+      },
+      {
+        "security": "888ECL28",
+        "close": 988.0,
+        "changePct": 1.86
+      },
+      {
+        "security": "925ECL28",
+        "close": 1050.5,
+        "changePct": 0.0
+      },
+      {
+        "security": "ENFUSE",
+        "close": 116.0,
+        "changePct": 1.75
+      },
+      {
+        "security": "EEPL",
+        "close": 105.0,
+        "changePct": 8.25
+      },
+      {
+        "security": "EVENTIONS",
+        "close": 57.3,
+        "changePct": 1.15
+      },
+      {
+        "security": "EXCELLENT",
+        "close": 185.0,
+        "changePct": 1.43
+      },
+      {
+        "security": "FALCONTECH",
+        "close": 9.9,
+        "changePct": 0.51
+      },
+      {
+        "security": "FEDERALBNK",
+        "close": 345.0,
+        "changePct": 2.89
+      },
+      {
+        "security": "FIDEL",
+        "close": 169.75,
+        "changePct": 1.19
+      },
+      {
+        "security": "GAJANAND",
+        "close": 7.3,
+        "changePct": 3.55
+      },
+      {
+        "security": "GLENMARK",
+        "close": 3412.5,
+        "changePct": 3.01
+      },
+      {
+        "security": "664GS2027",
+        "close": 98.9,
+        "changePct": 0.07
+      },
+      {
+        "security": "679GS2031",
+        "close": 99.9,
+        "changePct": 0.91
+      },
+      {
+        "security": "601GS2030",
+        "close": 98.4,
+        "changePct": 0.4
+      },
+      {
+        "security": "610GS2031",
+        "close": 104.5,
+        "changePct": 4.99
+      },
+      {
+        "security": "622GS2035",
+        "close": 94.0,
+        "changePct": 1.04
+      },
+      {
+        "security": "679GS2034",
+        "close": 97.5,
+        "changePct": 0.42
+      },
+      {
+        "security": "726GS2033",
+        "close": 102.1,
+        "changePct": 0.09
+      },
+      {
+        "security": "737GS2028",
+        "close": 101.87,
+        "changePct": 0.11
+      },
+      {
+        "security": "706GS2046",
+        "close": 107.5,
+        "changePct": 0.47
+      },
+      {
+        "security": "182D110327",
+        "close": 98.82,
+        "changePct": 0.84
+      },
+      {
+        "security": "364D070127",
+        "close": 99.86,
+        "changePct": 0.31
+      },
+      {
+        "security": "364D120827",
+        "close": 95.93,
+        "changePct": 1.37
+      },
+      {
+        "security": "364D181127",
+        "close": 93.81,
+        "changePct": 1.99
+      },
+      {
+        "security": "364D280127",
+        "close": 98.92,
+        "changePct": 0.38
+      },
+      {
+        "security": "91D040227",
+        "close": 98.78,
+        "changePct": 0.03
+      },
+      {
+        "security": "91D250227",
+        "close": 99.0,
+        "changePct": 0.03
+      },
+      {
+        "security": "91D280127",
+        "close": 99.54,
+        "changePct": 0.77
+      },
+      {
+        "security": "GOLDSTAR",
+        "close": 12.5,
+        "changePct": 4.17
+      },
+      {
+        "security": "GRASIM",
+        "close": 3176.0,
+        "changePct": 2.14
+      },
+      {
+        "security": "GJL",
+        "close": 535.0,
+        "changePct": 4.56
+      },
+      {
+        "security": "HALDER",
+        "close": 376.0,
+        "changePct": 0.27
+      },
+      {
+        "security": "HAPPY",
+        "close": 54.0,
+        "changePct": 1.69
+      },
+      {
+        "security": "HBSL",
+        "close": 48.04,
+        "changePct": 19.98
+      },
+      {
+        "security": "HBLENGINE",
+        "close": 761.0,
+        "changePct": 2.8
+      },
+      {
+        "security": "837IIFL28",
+        "close": 983.39,
+        "changePct": 0.04
+      },
+      {
+        "security": "IEML",
+        "close": 26.55,
+        "changePct": 9.94
+      },
+      {
+        "security": "INDUSINDBK",
+        "close": 1020.0,
+        "changePct": 3.24
+      },
+      {
+        "security": "INNOMET",
+        "close": 348.95,
+        "changePct": 4.99
+      },
+      {
+        "security": "INTEGRITY",
+        "close": 195.0,
+        "changePct": 2.77
+      },
+      {
+        "security": "975ISF28",
+        "close": 99699.66,
+        "changePct": 0.2
+      },
+      {
+        "security": "ISHAN",
+        "close": 0.5,
+        "changePct": 11.11
+      },
+      {
+        "security": "JFLLIFE",
+        "close": 9.7,
+        "changePct": 4.3
+      },
+      {
+        "security": "RETAIL",
+        "close": 37.2,
+        "changePct": 0.13
+      },
+      {
+        "security": "LENSKART",
+        "close": 745.0,
+        "changePct": 4.12
+      },
+      {
+        "security": "LUPIN",
+        "close": 2157.1,
+        "changePct": 1.62
+      },
+      {
+        "security": "MSL",
+        "close": 133.64,
+        "changePct": 0.48
+      },
+      {
+        "security": "MIEL",
+        "close": 13.65,
         "changePct": 5.0
       },
       {
-        "security": "VISHNUINFR",
-        "close": 125.1,
-        "changePct": 3.52
+        "security": "MANILAM",
+        "close": 32.5,
+        "changePct": 4.5
       },
       {
-        "security": "VOLERCAR",
-        "close": 266.65,
-        "changePct": 0.93
+        "security": "MARCO",
+        "close": 30.75,
+        "changePct": 1.65
       },
       {
-        "security": "1075WCA29",
-        "close": 6222.0,
+        "security": "MARINETRAN",
+        "close": 17.95,
+        "changePct": 4.97
+      },
+      {
+        "security": "11MCS27",
+        "close": 9870.95,
+        "changePct": 0.0
+      },
+      {
+        "security": "MHHL",
+        "close": 28.4,
+        "changePct": 4.22
+      },
+      {
+        "security": "MONOPHARMA",
+        "close": 8.85,
+        "changePct": 4.73
+      },
+      {
+        "security": "MMEL",
+        "close": 24.5,
+        "changePct": 4.7
+      },
+      {
+        "security": "NEAGI",
+        "close": 3384.2,
+        "changePct": 5.0
+      },
+      {
+        "security": "NEWJAISA",
+        "close": 17.6,
+        "changePct": 3.53
+      },
+      {
+        "security": "NHPC",
+        "close": 78.53,
+        "changePct": 2.6
+      },
+      {
+        "security": "ONGC",
+        "close": 219.55,
+        "changePct": 1.64
+      },
+      {
+        "security": "PAYTM",
+        "close": 1700.0,
+        "changePct": 4.63
+      },
+      {
+        "security": "ORCHASP",
+        "close": 1.34,
+        "changePct": 4.69
+      },
+      {
+        "security": "PEARLPOLY",
+        "close": 14.7,
+        "changePct": 5.0
+      },
+      {
+        "security": "7PFCL31",
+        "close": 1022.37,
+        "changePct": 2.12
+      },
+      {
+        "security": "730PFCL41",
+        "close": 1000.0,
+        "changePct": 1.52
+      },
+      {
+        "security": "PIONRINV",
+        "close": 62.77,
+        "changePct": 1.24
+      },
+      {
+        "security": "POOJALOGIS",
+        "close": 110.0,
+        "changePct": 3.77
+      },
+      {
+        "security": "POWERGRID",
+        "close": 273.7,
+        "changePct": 2.62
+      },
+      {
+        "security": "PNB",
+        "close": 144.3,
+        "changePct": 1.51
+      },
+      {
+        "security": "QUICKTOUCH",
+        "close": 15.95,
+        "changePct": 4.93
+      },
+      {
+        "security": "QUINTEGRA",
+        "close": 6.81,
+        "changePct": 1.95
+      },
+      {
+        "security": "RNPL",
+        "close": 58.3,
+        "changePct": 7.76
+      },
+      {
+        "security": "RFBL",
+        "close": 182.2,
+        "changePct": 4.98
+      },
+      {
+        "security": "RULKA",
+        "close": 94.85,
+        "changePct": 1.44
+      },
+      {
+        "security": "950SCL30",
+        "close": 102420.8,
+        "changePct": 0.32
+      },
+      {
+        "security": "955SCL35",
+        "close": 985.86,
+        "changePct": 0.03
+      },
+      {
+        "security": "712GA34A",
+        "close": 92.25,
+        "changePct": 1.04
+      },
+      {
+        "security": "808ML39",
+        "close": 95.68,
+        "changePct": 0.48
+      },
+      {
+        "security": "694OR30",
+        "close": 97.33,
+        "changePct": 0.57
+      },
+      {
+        "security": "815RJ47",
+        "close": 98.0,
+        "changePct": 3.16
+      },
+      {
+        "security": "1015SCL28",
+        "close": 800.0,
+        "changePct": 15.76
+      },
+      {
+        "security": "1015SCL28A",
+        "close": 449.0,
+        "changePct": 6.88
+      },
+      {
+        "security": "1025SCL34B",
+        "close": 1008.0,
+        "changePct": 0.69
+      },
+      {
+        "security": "835SCL23B",
+        "close": 891.35,
+        "changePct": 1.29
+      },
+      {
+        "security": "965SCL25F",
+        "close": 707.0,
+        "changePct": 0.5
+      },
+      {
+        "security": "1040UCL27B",
+        "close": 1003.42,
+        "changePct": 0.77
+      },
+      {
+        "security": "1075SCL33A",
+        "close": 1092.0,
+        "changePct": 10.98
+      },
+      {
+        "security": "980SCL33",
+        "close": 1155.0,
+        "changePct": 18.1
+      },
+      {
+        "security": "79IGT28",
+        "close": 1059.0,
+        "changePct": 1.34
+      },
+      {
+        "security": "860CIFCL28",
+        "close": 1012.0,
+        "changePct": 0.02
+      },
+      {
+        "security": "9PFL31A",
+        "close": 1049.0,
+        "changePct": 0.11
+      },
+      {
+        "security": "990SCL27",
+        "close": 1072.8,
+        "changePct": 0.03
+      },
+      {
+        "security": "IMC1",
+        "close": 250.5,
+        "changePct": 1.97
+      },
+      {
+        "security": "81TCHF28",
+        "close": 1019.8,
+        "changePct": 1.54
+      },
+      {
+        "security": "97SFL28",
+        "close": 1035.75,
+        "changePct": 0.03
+      },
+      {
+        "security": "SETUINFRA",
+        "close": 0.33,
+        "changePct": 3.13
+      },
+      {
+        "security": "SHEMAROO",
+        "close": 77.95,
         "changePct": 20.0
       },
       {
-        "security": "WCART-RE",
-        "close": 0.45,
-        "changePct": 12.5
+        "security": "SHREESIDHI",
+        "close": 47.8,
+        "changePct": 4.94
       },
       {
-        "security": "YASHOPTICS",
-        "close": 121.9,
+        "security": "SHREMINVIT",
+        "close": 101.0,
+        "changePct": 0.5
+      },
+      {
+        "security": "SHUBHLAXMI",
+        "close": 14.3,
+        "changePct": 4.38
+      },
+      {
+        "security": "SIGNORIA",
+        "close": 122.85,
+        "changePct": 5.0
+      },
+      {
+        "security": "SOLARINDS",
+        "close": 20400.0,
+        "changePct": 2.62
+      },
+      {
+        "security": "SONACOMS",
+        "close": 1034.0,
+        "changePct": 2.38
+      },
+      {
+        "security": "SONAMAC",
+        "close": 23.0,
+        "changePct": 0.66
+      },
+      {
+        "security": "SONAL",
+        "close": 72.5,
+        "changePct": 0.26
+      },
+      {
+        "security": "SONA",
+        "close": 115.37,
+        "changePct": 5.0
+      },
+      {
+        "security": "SPCON",
+        "close": 246.9,
+        "changePct": 1.67
+      },
+      {
+        "security": "SRIVASAVI",
+        "close": 70.0,
+        "changePct": 0.36
+      },
+      {
+        "security": "SUNPHARMA",
+        "close": 2206.2,
+        "changePct": 1.79
+      },
+      {
+        "security": "SUNLITE",
+        "close": 403.0,
+        "changePct": 0.49
+      },
+      {
+        "security": "SUPREMEENG",
+        "close": 8.11,
+        "changePct": 4.92
+      },
+      {
+        "security": "SYRMA",
+        "close": 1709.0,
+        "changePct": 5.36
+      },
+      {
+        "security": "TATAPOWER",
+        "close": 326.0,
+        "changePct": 3.12
+      },
+      {
+        "security": "735IRFC31",
+        "close": 1100.0,
+        "changePct": 0.36
+      },
+      {
+        "security": "TEAMTECH",
+        "close": 188.95,
+        "changePct": 0.35
+      },
+      {
+        "security": "762NTPC35F",
+        "close": 1175.0,
+        "changePct": 0.51
+      },
+      {
+        "security": "WIPL",
+        "close": 164.0,
+        "changePct": 1.14
+      },
+      {
+        "security": "TIJARIA",
+        "close": 6.86,
+        "changePct": 9.94
+      },
+      {
+        "security": "TIMESCAN",
+        "close": 38.85,
+        "changePct": 5.0
+      },
+      {
+        "security": "TORNTPHARM",
+        "close": 5187.5,
+        "changePct": 0.73
+      },
+      {
+        "security": "TVVISION",
+        "close": 1.29,
+        "changePct": 4.88
+      },
+      {
+        "security": "TVSINVIT",
+        "close": 128.0,
+        "changePct": 5.79
+      },
+      {
+        "security": "1050UCL28",
+        "close": 1015.0,
         "changePct": 0.99
+      },
+      {
+        "security": "ULTRACEMCO",
+        "close": 11995.0,
+        "changePct": 2.39
+      },
+      {
+        "security": "IIFLZC28",
+        "close": 1707.8,
+        "changePct": 0.46
+      },
+      {
+        "security": "USASEEDS",
+        "close": 81.0,
+        "changePct": 2.53
+      },
+      {
+        "security": "LIQUIDBETA",
+        "close": 1023.78,
+        "changePct": 0.02
+      },
+      {
+        "security": "115VCCL28",
+        "close": 99800.0,
+        "changePct": 1.73
+      },
+      {
+        "security": "125VCCL31",
+        "close": 97200.0,
+        "changePct": 0.1
+      },
+      {
+        "security": "VPFL",
+        "close": 54.95,
+        "changePct": 4.97
+      },
+      {
+        "security": "VINOD",
+        "close": 22.25,
+        "changePct": 9.88
+      },
+      {
+        "security": "11VSP27A",
+        "close": 10020.0,
+        "changePct": 0.2
+      },
+      {
+        "security": "1075WCAP28",
+        "close": 98635.01,
+        "changePct": 3.83
+      },
+      {
+        "security": "WIPRO",
+        "close": 187.94,
+        "changePct": 2.6
+      },
+      {
+        "security": "WCART-RE",
+        "close": 0.5,
+        "changePct": 11.11
+      },
+      {
+        "security": "YAAP",
+        "close": 68.35,
+        "changePct": 0.51
+      },
+      {
+        "security": "YESBANK",
+        "close": 22.02,
+        "changePct": 3.82
       }
     ],
     "lowerCircuitStocks": [
       {
+        "security": "SGBJUN29II",
+        "close": 12275.0,
+        "changePct": -1.07
+      },
+      {
         "security": "SGBJAN27",
-        "close": 12405.0,
-        "changePct": -0.36
+        "close": 12251.0,
+        "changePct": -1.24
       },
       {
-        "security": "SGBOCT27VI",
-        "close": 12360.16,
-        "changePct": -0.08
+        "security": "SGBDC27VII",
+        "close": 12230.2,
+        "changePct": -1.21
       },
       {
-        "security": "MSCI360",
-        "close": 10.29,
-        "changePct": -0.77
+        "security": "360ONE",
+        "close": 1264.0,
+        "changePct": -2.39
+      },
+      {
+        "security": "734IRFC28",
+        "close": 1029.48,
+        "changePct": -0.05
       },
       {
         "security": "764HUDCO31",
-        "close": 1143.0,
-        "changePct": -0.13
+        "close": 1135.0,
+        "changePct": -0.7
       },
       {
-        "security": "879NHPC28",
-        "close": 1119.26,
-        "changePct": -1.34
-      },
-      {
-        "security": "ABH",
-        "close": 28.8,
-        "changePct": -2.37
-      },
-      {
-        "security": "ADDICTIVE",
-        "close": 37.5,
-        "changePct": -3.1
-      },
-      {
-        "security": "9AEL29",
-        "close": 1001.01,
-        "changePct": -0.2
-      },
-      {
-        "security": "12AFIL28",
-        "close": 9985.37,
-        "changePct": -0.42
-      },
-      {
-        "security": "AGARWALTUF",
-        "close": 170.2,
-        "changePct": -5.42
-      },
-      {
-        "security": "AGIIL",
-        "close": 178.75,
-        "changePct": -9.99
-      },
-      {
-        "security": "AKI",
-        "close": 4.82,
-        "changePct": -4.93
-      },
-      {
-        "security": "ADD",
-        "close": 123.4,
-        "changePct": -4.97
-      },
-      {
-        "security": "AMBAAUTO",
-        "close": 95.6,
-        "changePct": -0.88
-      },
-      {
-        "security": "AONETMMQ50",
-        "close": 10.16,
-        "changePct": -0.78
-      },
-      {
-        "security": "915APSBC28",
-        "close": 101100.0,
-        "changePct": -0.77
-      },
-      {
-        "security": "ARCOTECH",
-        "close": 6.45,
-        "changePct": -4.87
-      },
-      {
-        "security": "ARSHIYA",
-        "close": 0.85,
-        "changePct": -4.49
-      },
-      {
-        "security": "ARUNAYA",
-        "close": 12.3,
-        "changePct": -4.65
-      },
-      {
-        "security": "ASHOKLEY",
-        "close": 134.25,
-        "changePct": -3.35
-      },
-      {
-        "security": "ASHUTOSH",
-        "close": 109.9,
+        "security": "876HUDCO28",
+        "close": 1069.99,
         "changePct": -0.54
       },
       {
-        "security": "ASHWINI",
-        "close": 130.05,
-        "changePct": -1.48
+        "security": "892NHPC33",
+        "close": 1277.01,
+        "changePct": -0.08
       },
       {
-        "security": "ASIANTNE",
-        "close": 8.58,
-        "changePct": -3.49
-      },
-      {
-        "security": "ASPIRE",
-        "close": 23.05,
-        "changePct": -4.95
-      },
-      {
-        "security": "AUROIMPEX",
-        "close": 29.35,
-        "changePct": -4.55
-      },
-      {
-        "security": "AVANCE",
-        "close": 0.6,
-        "changePct": -1.64
-      },
-      {
-        "security": "AVIANSH",
-        "close": 97.0,
-        "changePct": -0.51
-      },
-      {
-        "security": "AVROIND",
-        "close": 6.1,
-        "changePct": -4.98
-      },
-      {
-        "security": "BAJAJFINSV",
-        "close": 1813.9,
-        "changePct": -0.61
-      },
-      {
-        "security": "BALAJIPHOS",
-        "close": 125.0,
-        "changePct": -0.4
-      },
-      {
-        "security": "ABSLMSCIN",
-        "close": 30.04,
-        "changePct": -0.63
-      },
-      {
-        "security": "BLUECHIP",
-        "close": 1.23,
-        "changePct": -1.6
-      },
-      {
-        "security": "BMETRICS",
-        "close": 50.8,
-        "changePct": -1.55
-      },
-      {
-        "security": "810IRFC27",
-        "close": 1019.2,
-        "changePct": -0.06
-      },
-      {
-        "security": "863NHB34",
-        "close": 6250.0,
-        "changePct": -1.19
-      },
-      {
-        "security": "888NHB29",
-        "close": 5300.0,
-        "changePct": -7.52
-      },
-      {
-        "security": "888REC29",
-        "close": 1073.11,
-        "changePct": -1.37
-      },
-      {
-        "security": "BOSS",
-        "close": 49.4,
-        "changePct": -4.91
-      },
-      {
-        "security": "CKKRETAIL",
-        "close": 33.35,
+        "security": "ACSTECH",
+        "close": 73.08,
         "changePct": -4.99
       },
       {
-        "security": "CANARYS",
-        "close": 20.0,
-        "changePct": -4.31
+        "security": "AONESTEELS",
+        "close": 385.75,
+        "changePct": -19.99
       },
       {
-        "security": "CMNL",
-        "close": 100.0,
-        "changePct": -2.91
+        "security": "AATMAJ",
+        "close": 26.3,
+        "changePct": -5.9
       },
       {
-        "security": "CHAMUNDA",
-        "close": 38.1,
-        "changePct": -2.31
+        "security": "ABB",
+        "close": 7421.0,
+        "changePct": -2.78
       },
       {
-        "security": "CHAVDA",
-        "close": 46.0,
-        "changePct": -4.07
+        "security": "ABH",
+        "close": 27.75,
+        "changePct": -3.65
       },
       {
-        "security": "CLASSICEIL",
-        "close": 45.0,
-        "changePct": -1.1
-      },
-      {
-        "security": "COMSYN",
-        "close": 114.8,
-        "changePct": -10.0
-      },
-      {
-        "security": "CONTI",
-        "close": 9.65,
-        "changePct": -4.93
-      },
-      {
-        "security": "CURRENT",
-        "close": 82.0,
-        "changePct": -3.24
-      },
-      {
-        "security": "DASRA",
-        "close": 139.35,
-        "changePct": -4.98
-      },
-      {
-        "security": "DECCANTRAN",
-        "close": 12.55,
-        "changePct": -5.64
-      },
-      {
-        "security": "DELAPLEX",
-        "close": 102.0,
-        "changePct": -0.44
-      },
-      {
-        "security": "DIGJAMLMTD",
-        "close": 57.95,
-        "changePct": -4.98
-      },
-      {
-        "security": "DIVYADHAN",
-        "close": 46.55,
+        "security": "ACCORD",
+        "close": 85.5,
         "changePct": -5.0
       },
       {
-        "security": "KEEPLEARN",
-        "close": 1.33,
-        "changePct": -1.48
+        "security": "ACETEC",
+        "close": 81.85,
+        "changePct": -9.96
       },
       {
-        "security": "LIQUIDETF",
-        "close": 999.99,
-        "changePct": -0.0
+        "security": "ADANIENSOL",
+        "close": 1204.0,
+        "changePct": -4.33
       },
       {
-        "security": "GSEC10ADD",
-        "close": 26.7,
-        "changePct": -0.48
+        "security": "ADANIPOWER",
+        "close": 181.1,
+        "changePct": -3.1
       },
       {
-        "security": "MSCIADD",
-        "close": 30.2,
-        "changePct": -0.53
+        "security": "ADDICTIVE",
+        "close": 35.65,
+        "changePct": -4.93
       },
       {
-        "security": "EFACTOR",
-        "close": 213.0,
-        "changePct": -1.39
+        "security": "ABCAPITAL",
+        "close": 395.1,
+        "changePct": -2.02
+      },
+      {
+        "security": "AUSL",
+        "close": 20.0,
+        "changePct": -2.68
+      },
+      {
+        "security": "AEL120126",
+        "close": 1047.0,
+        "changePct": -0.1
+      },
+      {
+        "security": "AEL170725A",
+        "close": 1111.0,
+        "changePct": -0.63
+      },
+      {
+        "security": "0AEL31",
+        "close": 1004.95,
+        "changePct": -0.5
+      },
+      {
+        "security": "AERON",
+        "close": 64.0,
+        "changePct": -0.78
+      },
+      {
+        "security": "AFFORDABLE",
+        "close": 183.73,
+        "changePct": -5.0
+      },
+      {
+        "security": "1125AFIL29",
+        "close": 9917.32,
+        "changePct": -0.45
+      },
+      {
+        "security": "AGARWALFT",
+        "close": 21.4,
+        "changePct": -4.89
+      },
+      {
+        "security": "AGIIL",
+        "close": 169.85,
+        "changePct": -4.98
+      },
+      {
+        "security": "AIROLAM",
+        "close": 101.5,
+        "changePct": -1.44
+      },
+      {
+        "security": "AKSHAR",
+        "close": 0.42,
+        "changePct": -4.55
+      },
+      {
+        "security": "ADD",
+        "close": 117.25,
+        "changePct": -4.98
+      },
+      {
+        "security": "AMBAAUTO",
+        "close": 94.75,
+        "changePct": -0.89
+      },
+      {
+        "security": "AMBANIORGO",
+        "close": 209.0,
+        "changePct": -0.95
+      },
+      {
+        "security": "AMEYA",
+        "close": 114.95,
+        "changePct": -5.0
+      },
+      {
+        "security": "AEROPLANE",
+        "close": 202.27,
+        "changePct": -5.0
+      },
+      {
+        "security": "ANANDRATHI",
+        "close": 2465.0,
+        "changePct": -0.8
+      },
+      {
+        "security": "ANGELONE",
+        "close": 374.25,
+        "changePct": -3.54
+      },
+      {
+        "security": "ANKITMETAL",
+        "close": 1.61,
+        "changePct": -4.73
+      },
+      {
+        "security": "APOLLOHOSP",
+        "close": 9373.5,
+        "changePct": -0.91
+      },
+      {
+        "security": "915APSBC28",
+        "close": 100800.0,
+        "changePct": -0.3
+      },
+      {
+        "security": "AQYLON",
+        "close": 11.86,
+        "changePct": -4.97
+      },
+      {
+        "security": "ARCOTECH",
+        "close": 6.13,
+        "changePct": -4.96
+      },
+      {
+        "security": "ARSHIYA",
+        "close": 0.81,
+        "changePct": -4.71
+      },
+      {
+        "security": "ASHUTOSH",
+        "close": 104.05,
+        "changePct": -5.32
+      },
+      {
+        "security": "AHLEAST",
+        "close": 131.0,
+        "changePct": -0.85
+      },
+      {
+        "security": "AHLWEST",
+        "close": 485.0,
+        "changePct": -4.9
+      },
+      {
+        "security": "ASPIRE",
+        "close": 22.5,
+        "changePct": -2.39
+      },
+      {
+        "security": "ATALREAL",
+        "close": 13.31,
+        "changePct": -5.0
+      },
+      {
+        "security": "AVANA",
+        "close": 118.95,
+        "changePct": -5.78
+      },
+      {
+        "security": "AVROIND",
+        "close": 5.8,
+        "changePct": -4.92
+      },
+      {
+        "security": "BAGFILMS",
+        "close": 3.64,
+        "changePct": -2.41
+      },
+      {
+        "security": "STYLEBAAZA",
+        "close": 510.95,
+        "changePct": -10.0
+      },
+      {
+        "security": "BANKINDIA",
+        "close": 157.47,
+        "changePct": -1.56
+      },
+      {
+        "security": "BAWEJA",
+        "close": 21.0,
+        "changePct": -4.98
+      },
+      {
+        "security": "BEACON",
+        "close": 83.0,
+        "changePct": -6.21
+      },
+      {
+        "security": "BMISL",
+        "close": 173.75,
+        "changePct": -4.98
+      },
+      {
+        "security": "BHADORA",
+        "close": 91.0,
+        "changePct": -3.19
+      },
+      {
+        "security": "BHAGYANGR",
+        "close": 50.54,
+        "changePct": -5.0
+      },
+      {
+        "security": "BHARATFORG",
+        "close": 1770.0,
+        "changePct": -3.93
+      },
+      {
+        "security": "BHEL",
+        "close": 426.0,
+        "changePct": -6.17
+      },
+      {
+        "security": "ABSLMSCIN",
+        "close": 30.0,
+        "changePct": -0.13
+      },
+      {
+        "security": "BLISSGVS",
+        "close": 704.05,
+        "changePct": -5.0
+      },
+      {
+        "security": "BLUECHIP",
+        "close": 1.21,
+        "changePct": -1.63
+      },
+      {
+        "security": "BLUEPEBBLE",
+        "close": 62.6,
+        "changePct": -4.94
+      },
+      {
+        "security": "BOHRAIND",
+        "close": 9.23,
+        "changePct": -9.95
+      },
+      {
+        "security": "865IRFC29",
+        "close": 1116.3,
+        "changePct": -0.95
+      },
+      {
+        "security": "863NHB34",
+        "close": 6200.0,
+        "changePct": -0.8
+      },
+      {
+        "security": "BRITANNIA",
+        "close": 4519.9,
+        "changePct": -4.11
+      },
+      {
+        "security": "BSE",
+        "close": 3966.0,
+        "changePct": -6.3
+      },
+      {
+        "security": "CALSOFT",
+        "close": 17.71,
+        "changePct": -4.99
+      },
+      {
+        "security": "CEDAAR",
+        "close": 13.0,
+        "changePct": -4.76
+      },
+      {
+        "security": "CDSL",
+        "close": 1304.5,
+        "changePct": -2.61
+      },
+      {
+        "security": "CGPOWER",
+        "close": 734.8,
+        "changePct": -5.27
+      },
+      {
+        "security": "COMSYN",
+        "close": 109.1,
+        "changePct": -4.97
+      },
+      {
+        "security": "COMMITTED",
+        "close": 287.95,
+        "changePct": -0.78
+      },
+      {
+        "security": "CAMS",
+        "close": 683.5,
+        "changePct": -2.98
+      },
+      {
+        "security": "CREDENT",
+        "close": 417.8,
+        "changePct": -4.99
+      },
+      {
+        "security": "CROMPTON",
+        "close": 210.39,
+        "changePct": -3.8
+      },
+      {
+        "security": "CUMMINSIND",
+        "close": 4100.0,
+        "changePct": -5.32
+      },
+      {
+        "security": "CMRSL",
+        "close": 66.0,
+        "changePct": -2.94
+      },
+      {
+        "security": "DASRA",
+        "close": 132.4,
+        "changePct": -4.99
+      },
+      {
+        "security": "1275DCCL28",
+        "close": 9501.0,
+        "changePct": -4.92
+      },
+      {
+        "security": "DCMFINSERV",
+        "close": 4.2,
+        "changePct": -2.1
+      },
+      {
+        "security": "DELTIC",
+        "close": 36.55,
+        "changePct": -5.31
+      },
+      {
+        "security": "DHANLAXMI",
+        "close": 26.0,
+        "changePct": -3.53
+      },
+      {
+        "security": "DIRL",
+        "close": 7.2,
+        "changePct": -4.64
+      },
+      {
+        "security": "DHARIWAL",
+        "close": 18.75,
+        "changePct": -3.85
+      },
+      {
+        "security": "DIVISLAB",
+        "close": 12655.97,
+        "changePct": -1.8
+      },
+      {
+        "security": "DIVINEHIRA",
+        "close": 49.5,
+        "changePct": -4.99
+      },
+      {
+        "security": "DIVYADHAN",
+        "close": 44.25,
+        "changePct": -4.94
+      },
+      {
+        "security": "DRREDDY",
+        "close": 1324.9,
+        "changePct": -2.44
+      },
+      {
+        "security": "NEXT30ADD",
+        "close": 41.75,
+        "changePct": -0.64
+      },
+      {
+        "security": "DUCOL",
+        "close": 103.15,
+        "changePct": -6.57
+      },
+      {
+        "security": "DURLAX",
+        "close": 57.35,
+        "changePct": -5.21
+      },
+      {
+        "security": "E2E",
+        "close": 416.1,
+        "changePct": -5.0
       },
       {
         "security": "EBIX",
-        "close": 18.96,
+        "close": 18.02,
         "changePct": -4.96
       },
       {
         "security": "ECOFUEL",
-        "close": 85.5,
-        "changePct": -20.83
-      },
-      {
-        "security": "ESENSEX",
-        "close": 82.46,
-        "changePct": -0.22
-      },
-      {
-        "security": "ELITECON",
-        "close": 4.12,
-        "changePct": -4.85
-      },
-      {
-        "security": "EMPOWER",
-        "close": 0.87,
-        "changePct": -1.14
-      },
-      {
-        "security": "EEPL",
-        "close": 97.0,
-        "changePct": -5.87
-      },
-      {
-        "security": "EQUIPPP",
-        "close": 20.31,
-        "changePct": -4.29
-      },
-      {
-        "security": "FORGEAUTO",
-        "close": 88.05,
-        "changePct": -2.44
-      },
-      {
-        "security": "FEL",
-        "close": 0.28,
-        "changePct": -3.45
-      },
-      {
-        "security": "GML",
-        "close": 16.25,
-        "changePct": -4.13
-      },
-      {
-        "security": "GENCON",
-        "close": 13.88,
-        "changePct": -9.99
-      },
-      {
-        "security": "GLOBALPET",
-        "close": 145.0,
-        "changePct": -3.24
-      },
-      {
-        "security": "GODREJCP",
-        "close": 835.0,
-        "changePct": -1.17
-      },
-      {
-        "security": "657GS2033A",
-        "close": 97.16,
-        "changePct": -1.11
-      },
-      {
-        "security": "679GS2031",
-        "close": 99.0,
-        "changePct": -2.94
-      },
-      {
-        "security": "709GS2074",
-        "close": 92.49,
-        "changePct": -0.55
-      },
-      {
-        "security": "601GS2030",
-        "close": 98.01,
-        "changePct": -0.47
-      },
-      {
-        "security": "636GS2031",
-        "close": 98.38,
-        "changePct": -0.65
-      },
-      {
-        "security": "676GS2061",
-        "close": 90.2,
-        "changePct": -0.39
-      },
-      {
-        "security": "704GS2029",
-        "close": 100.01,
-        "changePct": -0.24
-      },
-      {
-        "security": "737GS2028",
-        "close": 101.76,
-        "changePct": -0.24
-      },
-      {
-        "security": "795GS2032",
-        "close": 104.6,
-        "changePct": -2.7
-      },
-      {
-        "security": "364D181127",
-        "close": 91.98,
-        "changePct": -2.0
-      },
-      {
-        "security": "91D180227",
-        "close": 98.73,
-        "changePct": -0.27
-      },
-      {
-        "security": "91D180327",
-        "close": 98.3,
-        "changePct": -0.3
-      },
-      {
-        "security": "GRADIENTE",
-        "close": 1.53,
+        "close": 81.25,
         "changePct": -4.97
       },
       {
-        "security": "GRANDOAK",
-        "close": 64.93,
-        "changePct": -4.99
+        "security": "ESENSEX",
+        "close": 82.13,
+        "changePct": -0.4
       },
       {
-        "security": "GRAVISSHO",
-        "close": 29.75,
-        "changePct": -0.83
+        "security": "EICHERMOT",
+        "close": 8362.5,
+        "changePct": -0.45
       },
       {
-        "security": "GREENASIA",
-        "close": 73.5,
-        "changePct": -2.0
+        "security": "ELGNZ",
+        "close": 64.8,
+        "changePct": -1.89
       },
       {
-        "security": "GCSL",
-        "close": 562.45,
-        "changePct": -20.0
+        "security": "ELITECON",
+        "close": 3.92,
+        "changePct": -4.85
       },
       {
-        "security": "GROWWLOVOL",
-        "close": 10.58,
-        "changePct": -0.19
+        "security": "EMKAYTOOLS",
+        "close": 89.5,
+        "changePct": -4.69
       },
       {
-        "security": "GVKPIL",
-        "close": 1.71,
-        "changePct": -1.72
-      },
-      {
-        "security": "HAPPY",
-        "close": 53.1,
+        "security": "EMPOWER",
+        "close": 0.84,
         "changePct": -3.45
       },
       {
-        "security": "HARITIND",
-        "close": 98.85,
+        "security": "ENNATURE",
+        "close": 212.23,
         "changePct": -5.0
       },
       {
-        "security": "HDFCLOWVOL",
-        "close": 20.9,
-        "changePct": -0.71
+        "security": "ESCONET",
+        "close": 292.45,
+        "changePct": -4.99
       },
       {
-        "security": "HINDZINC",
-        "close": 522.45,
-        "changePct": -1.23
+        "security": "111ESFB31",
+        "close": 102299.0,
+        "changePct": -0.1
       },
       {
-        "security": "87HMDA33",
-        "close": 102000.0,
-        "changePct": -1.45
+        "security": "FLEXITUFF",
+        "close": 2.56,
+        "changePct": -4.12
       },
       {
-        "security": "HOACFOODS",
-        "close": 657.0,
-        "changePct": -10.0
+        "security": "FLFL",
+        "close": 0.76,
+        "changePct": -3.8
       },
       {
-        "security": "HDIL",
-        "close": 1.66,
-        "changePct": -1.78
+        "security": "FEL",
+        "close": 0.27,
+        "changePct": -3.57
       },
       {
-        "security": "IBLFL",
-        "close": 59.0,
+        "security": "FELDVR",
+        "close": 1.7,
+        "changePct": -3.41
+      },
+      {
+        "security": "GTECJAINX",
+        "close": 30.32,
+        "changePct": -4.98
+      },
+      {
+        "security": "GATECH",
+        "close": 0.47,
+        "changePct": -9.62
+      },
+      {
+        "security": "GATECHDVR",
+        "close": 0.38,
+        "changePct": -5.0
+      },
+      {
+        "security": "GAIL",
+        "close": 178.88,
+        "changePct": -0.07
+      },
+      {
+        "security": "GANGABATH",
+        "close": 17.05,
+        "changePct": -6.83
+      },
+      {
+        "security": "GVT&D",
+        "close": 3854.7,
+        "changePct": -6.33
+      },
+      {
+        "security": "GENXAI",
+        "close": 65.6,
+        "changePct": -6.95
+      },
+      {
+        "security": "GLOBALPET",
+        "close": 139.35,
+        "changePct": -3.9
+      },
+      {
+        "security": "GMRAIRPORT",
+        "close": 90.9,
+        "changePct": -7.01
+      },
+      {
+        "security": "648GS2035",
+        "close": 96.04,
+        "changePct": -2.0
+      },
+      {
+        "security": "653GS2031",
+        "close": 99.0,
+        "changePct": -0.43
+      },
+      {
+        "security": "667GS2050",
+        "close": 91.0,
+        "changePct": -0.55
+      },
+      {
+        "security": "68GS2060",
+        "close": 89.51,
+        "changePct": -2.6
+      },
+      {
+        "security": "702GS2027",
+        "close": 100.19,
+        "changePct": -0.11
+      },
+      {
+        "security": "71GS2034",
+        "close": 99.63,
+        "changePct": -0.8
+      },
+      {
+        "security": "717GS2030",
+        "close": 101.1,
+        "changePct": -2.79
+      },
+      {
+        "security": "721GS2036",
+        "close": 99.95,
+        "changePct": -0.05
+      },
+      {
+        "security": "738GS2027",
+        "close": 100.4,
+        "changePct": -0.13
+      },
+      {
+        "security": "364D270827",
+        "close": 92.12,
+        "changePct": -2.0
+      },
+      {
+        "security": "GRADIENTE",
+        "close": 1.46,
+        "changePct": -4.58
+      },
+      {
+        "security": "GRANDOAK",
+        "close": 61.69,
+        "changePct": -4.99
+      },
+      {
+        "security": "GCSL",
+        "close": 506.25,
+        "changePct": -9.99
+      },
+      {
+        "security": "GSMFOILS",
+        "close": 32.0,
+        "changePct": -4.9
+      },
+      {
+        "security": "GVKPIL",
+        "close": 1.68,
+        "changePct": -1.75
+      },
+      {
+        "security": "HAMPTON",
+        "close": 5.41,
+        "changePct": -4.92
+      },
+      {
+        "security": "HARITIND",
+        "close": 93.95,
+        "changePct": -4.96
+      },
+      {
+        "security": "HCLTECH",
+        "close": 1397.0,
+        "changePct": -0.21
+      },
+      {
+        "security": "HDFCLIFE",
+        "close": 578.05,
+        "changePct": -1.58
+      },
+      {
+        "security": "HFTSEINDIA",
+        "close": 32.71,
+        "changePct": -0.34
+      },
+      {
+        "security": "HEROMOTOCO",
+        "close": 5208.0,
+        "changePct": -1.01
+      },
+      {
+        "security": "HFCL",
+        "close": 166.99,
+        "changePct": -5.0
+      },
+      {
+        "security": "HGSINDIALT",
+        "close": 134.0,
+        "changePct": -3.56
+      },
+      {
+        "security": "HIMALAYAN",
+        "close": 48.05,
+        "changePct": -3.51
+      },
+      {
+        "security": "HAL",
+        "close": 5247.5,
         "changePct": -3.75
       },
       {
-        "security": "91ICFL29",
-        "close": 99000.0,
-        "changePct": -1.0
+        "security": "HINDUNILVR",
+        "close": 2103.6,
+        "changePct": -2.15
       },
       {
-        "security": "IDFCFIRSTB",
-        "close": 79.3,
-        "changePct": -2.06
+        "security": "POWERINDIA",
+        "close": 28910.0,
+        "changePct": -5.52
       },
       {
-        "security": "IMPEXFERRO",
-        "close": 4.33,
+        "security": "HMAAGRO",
+        "close": 34.22,
+        "changePct": -9.99
+      },
+      {
+        "security": "HDIL",
+        "close": 1.63,
         "changePct": -1.81
       },
       {
-        "security": "INDUSINDBK",
-        "close": 988.0,
-        "changePct": -2.18
+        "security": "HUBTOWN",
+        "close": 127.71,
+        "changePct": -10.0
       },
       {
-        "security": "INOXWIND",
-        "close": 49.5,
-        "changePct": -8.16
+        "security": "ICICIBANK",
+        "close": 1612.0,
+        "changePct": -1.83
+      },
+      {
+        "security": "ICICIGI",
+        "close": 1683.1,
+        "changePct": -1.28
+      },
+      {
+        "security": "IDENTICAL",
+        "close": 13.95,
+        "changePct": -0.36
+      },
+      {
+        "security": "1225IFL27",
+        "close": 5001.0,
+        "changePct": -0.97
+      },
+      {
+        "security": "865IIFL31",
+        "close": 960.0,
+        "changePct": -1.69
+      },
+      {
+        "security": "885IIFL29",
+        "close": 1033.2,
+        "changePct": -0.86
+      },
+      {
+        "security": "IIFL06326",
+        "close": 1039.95,
+        "changePct": -0.0
+      },
+      {
+        "security": "IMPEXFERRO",
+        "close": 4.25,
+        "changePct": -1.85
+      },
+      {
+        "security": "ITTL",
+        "close": 63.4,
+        "changePct": -1.93
       },
       {
         "security": "INSPIRE",
+        "close": 10.8,
+        "changePct": -4.85
+      },
+      {
+        "security": "IPRINGLTD",
+        "close": 117.0,
+        "changePct": -1.68
+      },
+      {
+        "security": "880IREDA34",
+        "close": 1275.01,
+        "changePct": -3.76
+      },
+      {
+        "security": "920ISF28B",
+        "close": 9881.03,
+        "changePct": -0.35
+      },
+      {
+        "security": "925ISF29",
+        "close": 9764.84,
+        "changePct": -1.07
+      },
+      {
+        "security": "950ISF27C",
+        "close": 9992.26,
+        "changePct": -0.08
+      },
+      {
+        "security": "ITALIANE",
         "close": 11.35,
         "changePct": -4.62
       },
       {
-        "security": "IVZBSEBK10",
-        "close": 188.68,
-        "changePct": -0.5
-      },
-      {
-        "security": "ITALIANE",
-        "close": 11.9,
-        "changePct": -4.8
+        "security": "ITC",
+        "close": 293.1,
+        "changePct": -1.66
       },
       {
         "security": "JAINIK",
-        "close": 128.25,
-        "changePct": -5.0
-      },
-      {
-        "security": "JAYKAYPP",
-        "close": 162.0,
-        "changePct": -4.05
-      },
-      {
-        "security": "JEYYAM",
-        "close": 15.8,
-        "changePct": -3.66
-      },
-      {
-        "security": "RETAIL",
-        "close": 37.15,
-        "changePct": -1.98
-      },
-      {
-        "security": "KAMANWALA",
-        "close": 16.52,
-        "changePct": -2.82
-      },
-      {
-        "security": "KCEIL",
-        "close": 71.6,
-        "changePct": -2.92
-      },
-      {
-        "security": "KAYTEX",
-        "close": 53.95,
-        "changePct": -0.55
-      },
-      {
-        "security": "KCK",
-        "close": 8.8,
-        "changePct": -9.74
-      },
-      {
-        "security": "CONS",
-        "close": 12.48,
-        "changePct": -0.56
-      },
-      {
-        "security": "MOMENTUM30",
-        "close": 29.88,
-        "changePct": -0.8
-      },
-      {
-        "security": "LAKPRE",
-        "close": 4.0,
-        "changePct": -3.61
-      },
-      {
-        "security": "LRRPL",
-        "close": 89.2,
-        "changePct": -0.22
-      },
-      {
-        "security": "LEENEE",
-        "close": 6.7,
-        "changePct": -0.59
-      },
-      {
-        "security": "LICNETFN50",
-        "close": 282.48,
-        "changePct": -0.54
-      },
-      {
-        "security": "MVKAGRO",
-        "close": 166.15,
-        "changePct": -2.55
-      },
-      {
-        "security": "MRIL",
-        "close": 52.2,
-        "changePct": -1.14
-      },
-      {
-        "security": "MAITREYA",
-        "close": 101.65,
-        "changePct": -4.96
-      },
-      {
-        "security": "MANAKSIA",
-        "close": 73.17,
-        "changePct": -5.0
-      },
-      {
-        "security": "MANAKSTEEL",
-        "close": 161.5,
-        "changePct": -5.0
-      },
-      {
-        "security": "MANUGRAPH",
-        "close": 10.85,
-        "changePct": -3.81
-      },
-      {
-        "security": "MGSL",
-        "close": 34.0,
-        "changePct": -5.56
-      },
-      {
-        "security": "MEGAFLEX",
-        "close": 214.35,
+        "close": 121.85,
         "changePct": -4.99
       },
       {
-        "security": "MEP",
-        "close": 0.53,
-        "changePct": -1.85
+        "security": "KORE",
+        "close": 224.0,
+        "changePct": -4.84
       },
       {
-        "security": "MILTON",
-        "close": 45.5,
-        "changePct": -4.91
+        "security": "JAYESH",
+        "close": 97.0,
+        "changePct": -3.96
       },
       {
-        "security": "ALPHAETF",
-        "close": 25.53,
-        "changePct": -0.7
+        "security": "JSWSTEEL",
+        "close": 1286.8,
+        "changePct": -2.43
       },
       {
-        "security": "GSEC10YEAR",
-        "close": 30.22,
-        "changePct": -1.08
+        "security": "JUBLFOOD",
+        "close": 402.35,
+        "changePct": -0.75
       },
       {
-        "security": "MHHL",
-        "close": 27.25,
-        "changePct": -4.89
+        "security": "JYOTIGLOBL",
+        "close": 37.3,
+        "changePct": -1.84
       },
       {
-        "security": "MONOPHARMA",
-        "close": 8.45,
-        "changePct": -4.52
+        "security": "KALANA",
+        "close": 16.95,
+        "changePct": -2.02
       },
       {
-        "security": "MOPVTBANK",
-        "close": 9.86,
-        "changePct": -0.8
+        "security": "KALYANKJIL",
+        "close": 715.0,
+        "changePct": -1.52
       },
       {
-        "security": "MMEL",
-        "close": 23.4,
-        "changePct": -4.88
+        "security": "KANANIIND",
+        "close": 1.22,
+        "changePct": -6.15
       },
       {
-        "security": "MPDL",
-        "close": 26.0,
-        "changePct": -2.26
+        "security": "KARURVYSYA",
+        "close": 295.0,
+        "changePct": -4.68
       },
       {
-        "security": "NAHARCAP",
-        "close": 222.79,
-        "changePct": -0.92
-      },
-      {
-        "security": "NATIONALUM",
-        "close": 288.3,
-        "changePct": -1.57
-      },
-      {
-        "security": "NATCAPSUQ",
-        "close": 145.0,
-        "changePct": -1.23
-      },
-      {
-        "security": "NEPHROCARE",
-        "close": 80.6,
-        "changePct": -0.56
-      },
-      {
-        "security": "NMSTEEL",
-        "close": 25.0,
+        "security": "KLL",
+        "close": 35.0,
         "changePct": -7.41
       },
       {
-        "security": "893NHB29",
-        "close": 5700.0,
+        "security": "KAYTEX",
+        "close": 50.8,
+        "changePct": -5.84
+      },
+      {
+        "security": "KCK",
+        "close": 8.4,
+        "changePct": -4.55
+      },
+      {
+        "security": "KHERIAAUTO",
+        "close": 91.15,
+        "changePct": -3.03
+      },
+      {
+        "security": "KOTAKBANK",
+        "close": 506.3,
+        "changePct": -1.88
+      },
+      {
+        "security": "MSCIINDIA",
+        "close": 30.31,
+        "changePct": -0.53
+      },
+      {
+        "security": "KPITTECH",
+        "close": 531.85,
+        "changePct": -1.44
+      },
+      {
+        "security": "KRIDHANINF",
+        "close": 1.73,
+        "changePct": -4.42
+      },
+      {
+        "security": "LANDSMILL",
+        "close": 0.59,
+        "changePct": -1.67
+      },
+      {
+        "security": "LRRPL",
+        "close": 85.0,
+        "changePct": -4.71
+      },
+      {
+        "security": "LEENEE",
+        "close": 6.69,
+        "changePct": -0.15
+      },
+      {
+        "security": "LICHSGFIN",
+        "close": 545.05,
+        "changePct": -2.68
+      },
+      {
+        "security": "LICNETFN50",
+        "close": 282.0,
+        "changePct": -0.17
+      },
+      {
+        "security": "LLOYDS",
+        "close": 50.4,
+        "changePct": -5.0
+      },
+      {
+        "security": "MAGSON",
+        "close": 162.0,
+        "changePct": -5.26
+      },
+      {
+        "security": "M&M",
+        "close": 3402.9,
+        "changePct": -1.57
+      },
+      {
+        "security": "MAITREYA",
+        "close": 96.75,
+        "changePct": -4.82
+      },
+      {
+        "security": "MANAKALUCO",
+        "close": 29.74,
+        "changePct": -4.98
+      },
+      {
+        "security": "MANAKSIA",
+        "close": 69.52,
+        "changePct": -4.99
+      },
+      {
+        "security": "MANAKSTEEL",
+        "close": 153.43,
+        "changePct": -5.0
+      },
+      {
+        "security": "MANAPPURAM",
+        "close": 235.1,
+        "changePct": -6.05
+      },
+      {
+        "security": "MPEL",
+        "close": 22.0,
+        "changePct": -8.33
+      },
+      {
+        "security": "MANAV",
+        "close": 31.5,
+        "changePct": -2.33
+      },
+      {
+        "security": "MAL",
+        "close": 33.3,
+        "changePct": -4.31
+      },
+      {
+        "security": "MPIMANIPAL",
+        "close": 274.15,
+        "changePct": -19.13
+      },
+      {
+        "security": "MANKIND",
+        "close": 2775.0,
+        "changePct": -1.87
+      },
+      {
+        "security": "MARICO",
+        "close": 926.1,
+        "changePct": -1.93
+      },
+      {
+        "security": "MARUTI",
+        "close": 12802.0,
+        "changePct": -1.24
+      },
+      {
+        "security": "MASTER",
+        "close": 560.05,
+        "changePct": -0.7
+      },
+      {
+        "security": "MGSL",
+        "close": 32.8,
+        "changePct": -3.53
+      },
+      {
+        "security": "MAXPOSURE",
+        "close": 20.7,
+        "changePct": -3.72
+      },
+      {
+        "security": "MAYASHEEL",
+        "close": 22.55,
+        "changePct": -4.04
+      },
+      {
+        "security": "MBECL",
+        "close": 331.8,
+        "changePct": -1.99
+      },
+      {
+        "security": "MCON",
+        "close": 34.3,
         "changePct": -0.87
       },
       {
-        "security": "NIRAJISPAT",
-        "close": 270.0,
-        "changePct": -0.88
+        "security": "MEDICAPQ",
+        "close": 19.37,
+        "changePct": -5.0
       },
       {
-        "security": "NIRMAN",
-        "close": 22.1,
-        "changePct": -3.91
+        "security": "MERCANTILE",
+        "close": 19.6,
+        "changePct": -0.25
       },
       {
-        "security": "805NMC33",
-        "close": 118.01,
-        "changePct": -8.52
+        "security": "METALIC",
+        "close": 158.0,
+        "changePct": -1.62
       },
       {
-        "security": "OMFURN",
-        "close": 49.7,
-        "changePct": -0.3
+        "security": "ESG",
+        "close": 41.87,
+        "changePct": -0.85
+      },
+      {
+        "security": "MORARJEE",
+        "close": 4.06,
+        "changePct": -4.92
+      },
+      {
+        "security": "MONIFTY100",
+        "close": 26.04,
+        "changePct": -0.65
+      },
+      {
+        "security": "MOQUALITY",
+        "close": 191.75,
+        "changePct": -1.06
+      },
+      {
+        "security": "MOSERVICE",
+        "close": 32.72,
+        "changePct": -0.55
+      },
+      {
+        "security": "MOXSH",
+        "close": 97.0,
+        "changePct": -2.51
+      },
+      {
+        "security": "MUKESHB",
+        "close": 124.0,
+        "changePct": -4.62
+      },
+      {
+        "security": "MUNISH",
+        "close": 54.7,
+        "changePct": -0.18
+      },
+      {
+        "security": "RADIOCITY",
+        "close": 5.71,
+        "changePct": -4.03
+      },
+      {
+        "security": "MYSORPETRO",
+        "close": 113.13,
+        "changePct": -2.49
+      },
+      {
+        "security": "NTCIND",
+        "close": 132.2,
+        "changePct": -2.92
+      },
+      {
+        "security": "NEOCHEM",
+        "close": 90.85,
+        "changePct": -2.31
+      },
+      {
+        "security": "893NHB29",
+        "close": 5645.01,
+        "changePct": -0.96
+      },
+      {
+        "security": "NIDAN",
+        "close": 12.15,
+        "changePct": -5.45
+      },
+      {
+        "security": "OBEROIRLTY",
+        "close": 1692.6,
+        "changePct": -0.65
+      },
+      {
+        "security": "ONDOOR",
+        "close": 188.0,
+        "changePct": -7.39
+      },
+      {
+        "security": "ONEPOINT",
+        "close": 55.37,
+        "changePct": -10.0
       },
       {
         "security": "ONELIFECAP",
-        "close": 59.47,
+        "close": 56.5,
+        "changePct": -4.99
+      },
+      {
+        "security": "ONWARDTEC",
+        "close": 341.25,
         "changePct": -5.0
       },
       {
         "security": "OPTIVALUE",
-        "close": 152.0,
-        "changePct": -5.0
-      },
-      {
-        "security": "ORCHASP",
-        "close": 1.28,
-        "changePct": -4.48
+        "close": 147.5,
+        "changePct": -2.96
       },
       {
         "security": "ORTEL",
-        "close": 1.41,
-        "changePct": -1.4
+        "close": 1.39,
+        "changePct": -1.42
       },
       {
         "security": "OSIAHYPER",
-        "close": 1.16,
-        "changePct": -1.69
+        "close": 1.14,
+        "changePct": -1.72
       },
       {
         "security": "OWAIS",
-        "close": 30.9,
-        "changePct": -4.92
-      },
-      {
-        "security": "PACIFICI",
-        "close": 120.0,
-        "changePct": -0.25
-      },
-      {
-        "security": "PAPADMALJI",
-        "close": 35.15,
-        "changePct": -9.99
-      },
-      {
-        "security": "PARSVNATH",
-        "close": 1.84,
-        "changePct": -1.6
-      },
-      {
-        "security": "PASHUPATI",
-        "close": 12.94,
-        "changePct": -4.99
-      },
-      {
-        "security": "9PCPL28A",
-        "close": 9551.0,
-        "changePct": -0.01
-      },
-      {
-        "security": "PELATRO",
-        "close": 325.0,
-        "changePct": -4.41
-      },
-      {
-        "security": "PFCL36B",
-        "close": 51500.0,
-        "changePct": -0.68
-      },
-      {
-        "security": "7PFCL31",
-        "close": 1001.14,
-        "changePct": -0.09
-      },
-      {
-        "security": "PIIND",
-        "close": 1270.0,
-        "changePct": -1.64
-      },
-      {
-        "security": "PIONRINV",
-        "close": 62.0,
-        "changePct": -3.05
-      },
-      {
-        "security": "POOJALOGIS",
-        "close": 106.0,
-        "changePct": -0.19
-      },
-      {
-        "security": "PRATHAM",
-        "close": 97.8,
-        "changePct": -4.12
-      },
-      {
-        "security": "PULZ",
-        "close": 31.85,
-        "changePct": -4.93
-      },
-      {
-        "security": "PURVFLEXI",
-        "close": 35.5,
-        "changePct": -4.05
-      },
-      {
-        "security": "PUSHPA",
-        "close": 115.1,
-        "changePct": -3.76
-      },
-      {
-        "security": "QUESTLAB",
-        "close": 85.0,
-        "changePct": -3.41
-      },
-      {
-        "security": "QUICKTOUCH",
-        "close": 15.2,
-        "changePct": -5.0
-      },
-      {
-        "security": "QUINT",
-        "close": 81.02,
-        "changePct": -5.0
-      },
-      {
-        "security": "RADAAN",
-        "close": 2.05,
-        "changePct": -5.09
-      },
-      {
-        "security": "RADICO",
-        "close": 4185.2,
-        "changePct": -1.05
-      },
-      {
-        "security": "RADIOWALLA",
-        "close": 20.0,
-        "changePct": -0.25
-      },
-      {
-        "security": "RAJINDLTD",
-        "close": 58.0,
-        "changePct": -3.33
-      },
-      {
-        "security": "RBS",
-        "close": 62.25,
-        "changePct": -0.64
-      },
-      {
-        "security": "RATNAVEER",
-        "close": 240.2,
-        "changePct": -9.99
-      },
-      {
-        "security": "RELINFRA",
-        "close": 51.51,
-        "changePct": -2.0
-      },
-      {
-        "security": "IVZBANKNF",
-        "close": 62.74,
-        "changePct": -0.59
-      },
-      {
-        "security": "REXPRO",
-        "close": 26.6,
-        "changePct": -5.0
-      },
-      {
-        "security": "ROCKPP",
-        "close": 35.5,
-        "changePct": -15.48
-      },
-      {
-        "security": "RULKA",
-        "close": 93.5,
-        "changePct": -4.59
-      },
-      {
-        "security": "SAB",
-        "close": 180.0,
-        "changePct": -2.23
-      },
-      {
-        "security": "SADHNANIQ",
-        "close": 1.79,
-        "changePct": -4.79
-      },
-      {
-        "security": "SADHAV",
-        "close": 109.55,
-        "changePct": -2.19
-      },
-      {
-        "security": "SAICAPI",
-        "close": 175.77,
-        "changePct": -10.0
-      },
-      {
-        "security": "SANWARIA",
-        "close": 0.17,
-        "changePct": -5.56
-      },
-      {
-        "security": "945SCL32",
-        "close": 963.31,
-        "changePct": -4.15
-      },
-      {
-        "security": "793GJ40",
-        "close": 95.16,
-        "changePct": -4.84
-      },
-      {
-        "security": "814PN46",
-        "close": 95.74,
-        "changePct": -4.26
-      },
-      {
-        "security": "815RJ47",
-        "close": 95.0,
-        "changePct": -5.0
-      },
-      {
-        "security": "801TS47",
-        "close": 95.15,
+        "close": 29.4,
         "changePct": -4.85
       },
       {
-        "security": "890SFIL23A",
-        "close": 400.5,
-        "changePct": -3.49
+        "security": "PAPADMALJI",
+        "close": 33.4,
+        "changePct": -4.98
       },
       {
-        "security": "79NHIT35",
-        "close": 304.0,
-        "changePct": -0.15
-      },
-      {
-        "security": "865IHFL27",
-        "close": 981.0,
-        "changePct": -1.01
-      },
-      {
-        "security": "965SCL25C",
-        "close": 202.11,
-        "changePct": -12.94
-      },
-      {
-        "security": "990SCL27",
-        "close": 1072.5,
-        "changePct": -0.03
-      },
-      {
-        "security": "IMC1",
-        "close": 245.65,
-        "changePct": -2.13
-      },
-      {
-        "security": "81TCHF28",
-        "close": 1004.29,
-        "changePct": -2.02
-      },
-      {
-        "security": "94SFL28",
-        "close": 1060.0,
-        "changePct": -1.52
-      },
-      {
-        "security": "87LTF27",
-        "close": 1000.0,
-        "changePct": -0.32
-      },
-      {
-        "security": "898LTF29",
-        "close": 1061.1,
-        "changePct": -1.38
-      },
-      {
-        "security": "96SFIL24A",
-        "close": 950.55,
-        "changePct": -3.4
-      },
-      {
-        "security": "SERVICE",
-        "close": 60.0,
-        "changePct": -0.25
-      },
-      {
-        "security": "SETUINFRA",
-        "close": 0.32,
-        "changePct": -3.03
-      },
-      {
-        "security": "SEYAIND",
-        "close": 10.29,
-        "changePct": -1.91
-      },
-      {
-        "security": "SGLRES",
-        "close": 2.95,
-        "changePct": -4.84
-      },
-      {
-        "security": "SHANTI",
-        "close": 5.32,
-        "changePct": -2.92
-      },
-      {
-        "security": "SCML",
-        "close": 86.0,
-        "changePct": -6.78
-      },
-      {
-        "security": "SHERA",
-        "close": 169.0,
-        "changePct": -0.59
-      },
-      {
-        "security": "SHREEKARNI",
-        "close": 504.0,
-        "changePct": -4.96
-      },
-      {
-        "security": "SHREEOSFM",
-        "close": 53.0,
-        "changePct": -0.75
-      },
-      {
-        "security": "SHREESIDHI",
-        "close": 45.55,
-        "changePct": -4.91
-      },
-      {
-        "security": "SHREEJISPG",
-        "close": 760.05,
-        "changePct": -10.0
-      },
-      {
-        "security": "SHRENIK",
-        "close": 0.21,
-        "changePct": -4.55
-      },
-      {
-        "security": "SIDDHIKA",
-        "close": 203.05,
-        "changePct": -3.29
-      },
-      {
-        "security": "SILKY",
-        "close": 60.0,
-        "changePct": -3.46
-      },
-      {
-        "security": "SIMPLXREA",
-        "close": 93.5,
-        "changePct": -2.71
-      },
-      {
-        "security": "SKP",
-        "close": 158.2,
-        "changePct": -1.13
-      },
-      {
-        "security": "SONAMAC",
-        "close": 22.85,
-        "changePct": -4.99
-      },
-      {
-        "security": "SPCENET",
-        "close": 3.2,
-        "changePct": -0.62
-      },
-      {
-        "security": "SSFL",
-        "close": 260.0,
-        "changePct": -0.27
-      },
-      {
-        "security": "STLSTRINF",
-        "close": 20.9,
-        "changePct": -4.96
-      },
-      {
-        "security": "SUNSHINE",
-        "close": 270.45,
-        "changePct": -9.99
-      },
-      {
-        "security": "SIEL",
-        "close": 25.26,
-        "changePct": -4.86
-      },
-      {
-        "security": "SURAJLTD",
-        "close": 185.0,
-        "changePct": -0.04
-      },
-      {
-        "security": "SYLVANPLY",
-        "close": 43.0,
-        "changePct": -2.71
-      },
-      {
-        "security": "TAPIFRUIT",
-        "close": 38.0,
-        "changePct": -2.19
-      },
-      {
-        "security": "76NHAI31",
-        "close": 1145.0,
-        "changePct": -0.03
-      },
-      {
-        "security": "TECILCHEM",
-        "close": 11.34,
-        "changePct": -4.95
-      },
-      {
-        "security": "TGL",
-        "close": 7.15,
-        "changePct": -1.38
-      },
-      {
-        "security": "TEJASCARGO",
-        "close": 385.0,
-        "changePct": -1.28
-      },
-      {
-        "security": "THACKER",
-        "close": 990.0,
-        "changePct": -0.99
-      },
-      {
-        "security": "THESL",
-        "close": 8.2,
-        "changePct": -3.53
-      },
-      {
-        "security": "TIKONA",
-        "close": 50.96,
-        "changePct": -2.0
-      },
-      {
-        "security": "TIMESCAN",
+        "security": "PARAGON",
         "close": 37.0,
-        "changePct": -4.88
+        "changePct": -2.63
       },
       {
-        "security": "TOUCHWOOD",
-        "close": 56.68,
-        "changePct": -0.49
+        "security": "PARAMOUNT",
+        "close": 36.75,
+        "changePct": -4.92
       },
       {
-        "security": "TSC",
-        "close": 27.15,
-        "changePct": -4.74
-      },
-      {
-        "security": "UPHOT",
-        "close": 1500.0,
+        "security": "PSFL",
+        "close": 20.0,
         "changePct": -4.76
       },
       {
-        "security": "1050UCL28",
-        "close": 1005.03,
-        "changePct": -0.29
+        "security": "PARSVNATH",
+        "close": 1.81,
+        "changePct": -1.63
       },
       {
-        "security": "UWCSL",
-        "close": 93.9,
-        "changePct": -4.91
+        "security": "PARTYCRUS",
+        "close": 90.0,
+        "changePct": -1.1
       },
       {
-        "security": "UHTL",
-        "close": 170.1,
-        "changePct": -5.0
+        "security": "PASHUPATI",
+        "close": 12.3,
+        "changePct": -4.95
       },
       {
-        "security": "910TCAP28",
-        "close": 1050.0,
-        "changePct": -0.24
+        "security": "PETRONET",
+        "close": 335.1,
+        "changePct": -2.35
       },
       {
-        "security": "UPL",
-        "close": 477.7,
-        "changePct": -2.51
+        "security": "PGEL",
+        "close": 521.15,
+        "changePct": -4.38
       },
       {
-        "security": "GILT5BETA",
-        "close": 66.45,
-        "changePct": -2.11
+        "security": "PIDILITIND",
+        "close": 1577.0,
+        "changePct": -1.17
       },
       {
-        "security": "UTKAL",
-        "close": 39.0,
-        "changePct": -2.5
+        "security": "PNBHOUSING",
+        "close": 1078.7,
+        "changePct": -1.84
       },
       {
-        "security": "UTSSAV",
-        "close": 305.45,
-        "changePct": -4.99
+        "security": "POLYCAB",
+        "close": 6749.5,
+        "changePct": -5.1
       },
       {
-        "security": "VTMLTD",
-        "close": 40.2,
-        "changePct": -2.0
+        "security": "POLYSIL",
+        "close": 35.5,
+        "changePct": -4.95
       },
       {
-        "security": "VGCL",
-        "close": 52.06,
-        "changePct": -2.0
+        "security": "PRANIK",
+        "close": 33.05,
+        "changePct": -5.44
       },
       {
-        "security": "VIJIFIN",
-        "close": 10.74,
-        "changePct": -1.92
+        "security": "PRATHAM",
+        "close": 95.0,
+        "changePct": -2.86
       },
       {
-        "security": "VIKASECO",
-        "close": 0.75,
-        "changePct": -1.32
+        "security": "PRESTIGE",
+        "close": 1634.6,
+        "changePct": -0.81
       },
       {
-        "security": "VINSYS",
-        "close": 595.0,
-        "changePct": -1.76
-      },
-      {
-        "security": "VIVIDHA",
+        "security": "PRISMX",
         "close": 0.45,
         "changePct": -2.17
       },
       {
-        "security": "VISAMAN",
-        "close": 22.8,
+        "security": "PROPSHOP",
+        "close": 63.0,
+        "changePct": -2.85
+      },
+      {
+        "security": "PROV",
+        "close": 2095.0,
+        "changePct": -2.56
+      },
+      {
+        "security": "PULZ",
+        "close": 31.5,
+        "changePct": -1.1
+      },
+      {
+        "security": "QUICKHEAL",
+        "close": 228.9,
         "changePct": -5.0
       },
       {
-        "security": "VISHWAS",
-        "close": 30.4,
+        "security": "QUINT",
+        "close": 76.97,
         "changePct": -5.0
       },
       {
-        "security": "VIVIMEDLAB",
-        "close": 6.25,
+        "security": "QVCEL",
+        "close": 21.7,
+        "changePct": -4.82
+      },
+      {
+        "security": "RADIOWALLA",
+        "close": 19.6,
+        "changePct": -2.0
+      },
+      {
+        "security": "RAJPALAYAM",
+        "close": 658.0,
+        "changePct": -1.98
+      },
+      {
+        "security": "RAJPUTANA",
+        "close": 207.0,
+        "changePct": -5.2
+      },
+      {
+        "security": "RATNAVEER",
+        "close": 228.2,
+        "changePct": -5.0
+      },
+      {
+        "security": "READYMIX",
+        "close": 40.25,
+        "changePct": -3.01
+      },
+      {
+        "security": "RELINFRA",
+        "close": 50.48,
+        "changePct": -2.0
+      },
+      {
+        "security": "IVZBANKNF",
+        "close": 62.29,
+        "changePct": -0.72
+      },
+      {
+        "security": "REXPIPES",
+        "close": 67.25,
+        "changePct": -4.95
+      },
+      {
+        "security": "REXPRO",
+        "close": 25.3,
+        "changePct": -4.89
+      },
+      {
+        "security": "RICHA",
+        "close": 66.5,
+        "changePct": -5.0
+      },
+      {
+        "security": "ROCKINGDCE",
+        "close": 170.0,
+        "changePct": -2.19
+      },
+      {
+        "security": "ROLLT",
+        "close": 5.87,
+        "changePct": -4.86
+      },
+      {
+        "security": "ROXHITECH",
+        "close": 50.0,
+        "changePct": -4.94
+      },
+      {
+        "security": "ROYALARC",
+        "close": 140.0,
+        "changePct": -10.83
+      },
+      {
+        "security": "RUCHINFRA",
+        "close": 4.25,
+        "changePct": -2.07
+      },
+      {
+        "security": "SATECH",
+        "close": 33.95,
+        "changePct": -5.3
+      },
+      {
+        "security": "SADHAV",
+        "close": 109.0,
+        "changePct": -0.5
+      },
+      {
+        "security": "SAHASRA",
+        "close": 298.5,
+        "changePct": -5.0
+      },
+      {
+        "security": "SAICAPI",
+        "close": 158.2,
+        "changePct": -10.0
+      },
+      {
+        "security": "SAJHOTELS",
+        "close": 24.2,
+        "changePct": -3.2
+      },
+      {
+        "security": "SAKUMA",
+        "close": 1.5,
+        "changePct": -1.96
+      },
+      {
+        "security": "SAMAY",
+        "close": 43.7,
+        "changePct": -5.0
+      },
+      {
+        "security": "SAMBANDAM",
+        "close": 97.7,
+        "changePct": -4.96
+      },
+      {
+        "security": "SAIFL",
+        "close": 3.8,
+        "changePct": -1.3
+      },
+      {
+        "security": "SANGANI",
+        "close": 57.2,
+        "changePct": -1.46
+      },
+      {
+        "security": "SATIPOLY",
+        "close": 30.1,
+        "changePct": -4.9
+      },
+      {
+        "security": "965SCL30",
+        "close": 1015.0,
+        "changePct": -0.45
+      },
+      {
+        "security": "77AP29A",
+        "close": 99.85,
+        "changePct": -1.0
+      },
+      {
+        "security": "724KL41",
+        "close": 90.6,
+        "changePct": -2.58
+      },
+      {
+        "security": "785PN32",
+        "close": 99.62,
+        "changePct": -0.38
+      },
+      {
+        "security": "792PN44",
+        "close": 96.85,
+        "changePct": -4.11
+      },
+      {
+        "security": "745WB44A",
+        "close": 91.94,
+        "changePct": -3.22
+      },
+      {
+        "security": "1015SCL28B",
+        "close": 663.94,
+        "changePct": -20.0
+      },
+      {
+        "security": "1050SCL30",
+        "close": 718.0,
+        "changePct": -20.2
+      },
+      {
+        "security": "865IIFL28",
+        "close": 984.64,
+        "changePct": -0.14
+      },
+      {
+        "security": "875IHFL29",
+        "close": 990.0,
         "changePct": -1.88
       },
       {
-        "security": "WELINV",
-        "close": 1965.0,
-        "changePct": -3.16
+        "security": "897MOFSL29",
+        "close": 1014.1,
+        "changePct": -0.17
       },
       {
-        "security": "YAAP",
-        "close": 68.0,
-        "changePct": -0.51
+        "security": "948SCL27A",
+        "close": 900.0,
+        "changePct": -9.91
       },
       {
-        "security": "YUDIZ",
-        "close": 20.6,
-        "changePct": -1.9
+        "security": "965AEL27",
+        "close": 1027.01,
+        "changePct": -0.19
+      },
+      {
+        "security": "980SCL33D",
+        "close": 670.3,
+        "changePct": -16.11
+      },
+      {
+        "security": "985SFIL28",
+        "close": 410.0,
+        "changePct": -1.13
+      },
+      {
+        "security": "IMC1",
+        "close": 245.0,
+        "changePct": -2.0
+      },
+      {
+        "security": "957ICCL25",
+        "close": 1025.0,
+        "changePct": -0.01
+      },
+      {
+        "security": "SECURKLOUD",
+        "close": 11.69,
+        "changePct": -4.96
+      },
+      {
+        "security": "865TCAPS27",
+        "close": 1031.9,
+        "changePct": -0.11
+      },
+      {
+        "security": "SEYAIND",
+        "close": 10.09,
+        "changePct": -1.94
+      },
+      {
+        "security": "SGLRES",
+        "close": 2.81,
+        "changePct": -4.75
+      },
+      {
+        "security": "SHALPAINTS",
+        "close": 114.36,
+        "changePct": -10.0
+      },
+      {
+        "security": "SHERA",
+        "close": 168.0,
+        "changePct": -0.59
+      },
+      {
+        "security": "SHERVANI",
+        "close": 307.0,
+        "changePct": -0.98
+      },
+      {
+        "security": "SHIGAN",
+        "close": 50.75,
+        "changePct": -8.06
+      },
+      {
+        "security": "SHIVAUM",
+        "close": 270.35,
+        "changePct": -9.99
+      },
+      {
+        "security": "SBTAPES",
+        "close": 129.25,
+        "changePct": -4.58
+      },
+      {
+        "security": "SHREEKARNI",
+        "close": 478.8,
+        "changePct": -5.0
+      },
+      {
+        "security": "SHREEDHAR",
+        "close": 190.0,
+        "changePct": -3.55
+      },
+      {
+        "security": "SHREEJISPG",
+        "close": 722.05,
+        "changePct": -5.0
+      },
+      {
+        "security": "SHRENIK",
+        "close": 0.2,
+        "changePct": -4.76
+      },
+      {
+        "security": "SHRIKANHA",
+        "close": 19.0,
+        "changePct": -5.0
+      },
+      {
+        "security": "SKCIL",
+        "close": 66.49,
+        "changePct": -4.99
+      },
+      {
+        "security": "SHRITECH",
+        "close": 60.0,
+        "changePct": -0.99
+      },
+      {
+        "security": "VASUPRADA",
+        "close": 87.3,
+        "changePct": -3.32
+      },
+      {
+        "security": "SHRIRAMFIN",
+        "close": 818.0,
+        "changePct": -4.06
+      },
+      {
+        "security": "SIMCA",
+        "close": 480.0,
+        "changePct": -0.41
+      },
+      {
+        "security": "SIMPLXREA",
+        "close": 89.0,
+        "changePct": -4.81
+      },
+      {
+        "security": "SINGLON",
+        "close": 94.1,
+        "changePct": -5.0
+      },
+      {
+        "security": "SNOWMAN",
+        "close": 31.5,
+        "changePct": -0.85
+      },
+      {
+        "security": "SPECTSTM",
+        "close": 52.0,
+        "changePct": -0.84
+      },
+      {
+        "security": "LOTUSDEV",
+        "close": 179.34,
+        "changePct": -10.0
+      },
+      {
+        "security": "SETL",
+        "close": 529.4,
+        "changePct": -5.0
+      },
+      {
+        "security": "SBIN",
+        "close": 1071.7,
+        "changePct": -1.23
+      },
+      {
+        "security": "SAIL",
+        "close": 140.5,
+        "changePct": -6.71
+      },
+      {
+        "security": "STLNETWORK",
+        "close": 42.62,
+        "changePct": -4.99
+      },
+      {
+        "security": "SUNDARAM",
+        "close": 0.97,
+        "changePct": -2.02
+      },
+      {
+        "security": "SUNLOC",
+        "close": 65.5,
+        "changePct": -4.38
+      },
+      {
+        "security": "SUNSHINE",
+        "close": 256.95,
+        "changePct": -4.99
+      },
+      {
+        "security": "SYNOPTICS",
+        "close": 57.2,
+        "changePct": -4.98
+      },
+      {
+        "security": "TAC",
+        "close": 305.9,
+        "changePct": -4.99
+      },
+      {
+        "security": "TCS",
+        "close": 2432.4,
+        "changePct": -1.55
+      },
+      {
+        "security": "TATACONSUM",
+        "close": 1057.2,
+        "changePct": -3.52
+      },
+      {
+        "security": "TATAELXSI",
+        "close": 3648.9,
+        "changePct": -0.91
+      },
+      {
+        "security": "769NHAI31",
+        "close": 1089.0,
+        "changePct": -0.28
+      },
+      {
+        "security": "735NHAI31",
+        "close": 1118.0,
+        "changePct": -0.0
+      },
+      {
+        "security": "TBI",
+        "close": 55.3,
+        "changePct": -2.3
+      },
+      {
+        "security": "TECILCHEM",
+        "close": 10.78,
+        "changePct": -4.94
+      },
+      {
+        "security": "TGL",
+        "close": 7.05,
+        "changePct": -1.4
+      },
+      {
+        "security": "TCL",
+        "close": 98.0,
+        "changePct": -3.87
+      },
+      {
+        "security": "GROBTEA",
+        "close": 859.0,
+        "changePct": -0.46
+      },
+      {
+        "security": "INDHOTEL",
+        "close": 907.0,
+        "changePct": -0.44
+      },
+      {
+        "security": "TIKONA",
+        "close": 49.95,
+        "changePct": -1.98
+      },
+      {
+        "security": "TOYAMSL",
+        "close": 0.54,
+        "changePct": -3.57
+      },
+      {
+        "security": "TRU",
+        "close": 4.51,
+        "changePct": -4.85
+      },
+      {
+        "security": "935TSI31",
+        "close": 101697.63,
+        "changePct": -4.09
+      },
+      {
+        "security": "TIINDIA",
+        "close": 1961.0,
+        "changePct": -2.97
+      },
+      {
+        "security": "TUNWAL",
+        "close": 18.4,
+        "changePct": -1.87
+      },
+      {
+        "security": "TURTLEMINT",
+        "close": 52.2,
+        "changePct": -4.99
+      },
+      {
+        "security": "TCHF30",
+        "close": 1032.0,
+        "changePct": -5.42
+      },
+      {
+        "security": "UNIINFO",
+        "close": 10.0,
+        "changePct": -6.19
+      },
+      {
+        "security": "UHTL",
+        "close": 161.6,
+        "changePct": -5.0
+      },
+      {
+        "security": "UNITDSPR",
+        "close": 1309.5,
+        "changePct": -0.42
+      },
+      {
+        "security": "UNOMINDA",
+        "close": 1396.1,
+        "changePct": -0.99
+      },
+      {
+        "security": "IIFLZC28C",
+        "close": 1665.0,
+        "changePct": -0.06
+      },
+      {
+        "security": "10IIFL29",
+        "close": 996.0,
+        "changePct": -2.35
+      },
+      {
+        "security": "UPL",
+        "close": 462.75,
+        "changePct": -3.13
+      },
+      {
+        "security": "NIF500BETA",
+        "close": 37.67,
+        "changePct": -1.59
+      },
+      {
+        "security": "SECLEDBETA",
+        "close": 14.92,
+        "changePct": -0.07
+      },
+      {
+        "security": "VTMLTD",
+        "close": 39.4,
+        "changePct": -1.99
+      },
+      {
+        "security": "VLINFRA",
+        "close": 18.3,
+        "changePct": -0.81
+      },
+      {
+        "security": "VALUE360",
+        "close": 100.35,
+        "changePct": -1.47
+      },
+      {
+        "security": "VCL",
+        "close": 2.84,
+        "changePct": -4.7
+      },
+      {
+        "security": "VISL",
+        "close": 19.67,
+        "changePct": -4.98
+      },
+      {
+        "security": "VIAZ",
+        "close": 93.1,
+        "changePct": -5.0
+      },
+      {
+        "security": "VIJIFIN",
+        "close": 10.53,
+        "changePct": -1.96
+      },
+      {
+        "security": "VIKASECO",
+        "close": 0.71,
+        "changePct": -5.33
+      },
+      {
+        "security": "VIKASLIFE",
+        "close": 1.0,
+        "changePct": -1.96
+      },
+      {
+        "security": "VIRTUALG",
+        "close": 0.37,
+        "changePct": -2.63
+      },
+      {
+        "security": "VISAMAN",
+        "close": 21.7,
+        "changePct": -4.82
+      },
+      {
+        "security": "VISDEM",
+        "close": 93.7,
+        "changePct": -0.85
+      },
+      {
+        "security": "VMM",
+        "close": 84.1,
+        "changePct": -1.64
+      },
+      {
+        "security": "VIVIMEDLAB",
+        "close": 6.13,
+        "changePct": -1.92
+      },
+      {
+        "security": "VOLTAS",
+        "close": 1109.8,
+        "changePct": -3.22
+      },
+      {
+        "security": "WEWIN",
+        "close": 40.0,
+        "changePct": -0.27
+      },
+      {
+        "security": "YOGIRAJ",
+        "close": 43.85,
+        "changePct": -9.96
+      },
+      {
+        "security": "ZENITHDRUG",
+        "close": 42.0,
+        "changePct": -1.75
       },
       {
         "security": "ZENITHEXPO",
-        "close": 170.62,
-        "changePct": -2.5
-      },
-      {
-        "security": "NXT100CASE",
-        "close": 10.61,
-        "changePct": -0.47
+        "close": 165.0,
+        "changePct": -3.29
       }
     ]
   },
   "volatility": {
-    "medianRangePct": 2.98,
-    "highVolatility": 813,
-    "lowVolatility": 308,
+    "medianRangePct": 4.43,
+    "highVolatility": 1471,
+    "lowVolatility": 235,
     "mostVolatile": [
       {
-        "security": "S&SPOWER",
-        "close": 257.15,
-        "changePct": 3.84,
-        "rangePct": 25.78,
-        "tradeValue": 413680.0
+        "security": "CUPID",
+        "close": 292.05,
+        "changePct": -23.0,
+        "rangePct": 37.27,
+        "tradeValue": 26085833849.0
       },
       {
-        "security": "UMESLTD",
-        "close": 4.12,
-        "changePct": -0.96,
-        "rangePct": 25.0,
-        "tradeValue": 2254220.0
+        "security": "NORBTEAEXP",
+        "close": 47.36,
+        "changePct": -10.44,
+        "rangePct": 34.73,
+        "tradeValue": 321360.0
       },
       {
-        "security": "LAHOTIOV",
-        "close": 32.27,
-        "changePct": -9.78,
-        "rangePct": 24.08,
-        "tradeValue": 286866.0
+        "security": "PATANJALI",
+        "close": 228.45,
+        "changePct": -23.08,
+        "rangePct": 34.54,
+        "tradeValue": 20156498205.0
       },
       {
-        "security": "ONEPOINT",
-        "close": 61.52,
-        "changePct": -18.97,
-        "rangePct": 23.44,
-        "tradeValue": 2279792440.0
+        "security": "ROCKPP",
+        "close": 35.0,
+        "changePct": -1.41,
+        "rangePct": 29.57,
+        "tradeValue": 446100.0
       },
       {
-        "security": "AJOONI",
-        "close": 2.83,
-        "changePct": 3.28,
-        "rangePct": 21.2,
-        "tradeValue": 3522785.0
+        "security": "NICCOPAR",
+        "close": 67.84,
+        "changePct": -3.09,
+        "rangePct": 27.48,
+        "tradeValue": 22213163.0
       },
       {
-        "security": "ANSALBU",
-        "close": 67.45,
-        "changePct": 2.88,
-        "rangePct": 19.85,
-        "tradeValue": 141325.0
+        "security": "TFCILTD",
+        "close": 124.87,
+        "changePct": -19.78,
+        "rangePct": 27.15,
+        "tradeValue": 1686680547.0
       },
       {
-        "security": "VMSTMT",
-        "close": 39.96,
-        "changePct": 12.6,
-        "rangePct": 19.84,
-        "tradeValue": 15268907.0
+        "security": "TECHNOCRAF",
+        "close": 397.7,
+        "changePct": -19.51,
+        "rangePct": 26.75,
+        "tradeValue": 932643264.0
       },
       {
-        "security": "MANIKA",
-        "close": 48.31,
-        "changePct": 19.37,
-        "rangePct": 19.23,
-        "tradeValue": 171488942.0
+        "security": "DJML",
+        "close": 66.08,
+        "changePct": -7.79,
+        "rangePct": 25.51,
+        "tradeValue": 26468229.0
       },
       {
-        "security": "SEJALLTD",
-        "close": 737.45,
-        "changePct": -3.9,
-        "rangePct": 19.19,
-        "tradeValue": 194042724.0
+        "security": "JSLL",
+        "close": 221.4,
+        "changePct": -19.34,
+        "rangePct": 25.47,
+        "tradeValue": 1014518489.0
       },
       {
-        "security": "PNGSREVA",
-        "close": 530.5,
-        "changePct": 2.24,
-        "rangePct": 19.13,
-        "tradeValue": 2842921297.0
+        "security": "PANORAMA",
+        "close": 45.39,
+        "changePct": -18.35,
+        "rangePct": 25.38,
+        "tradeValue": 84976099.0
       },
       {
-        "security": "TTL",
-        "close": 6.18,
-        "changePct": -1.44,
-        "rangePct": 18.61,
-        "tradeValue": 1552678.0
+        "security": "AONESTEELS",
+        "close": 385.75,
+        "changePct": -19.99,
+        "rangePct": 24.43,
+        "tradeValue": 940980549.0
       },
       {
-        "security": "ACETEC",
-        "close": 90.9,
-        "changePct": 7.51,
-        "rangePct": 18.59,
-        "tradeValue": 15903420.0
+        "security": "BLSPOLY",
+        "close": 220.95,
+        "changePct": -16.31,
+        "rangePct": 24.35,
+        "tradeValue": 1518559329.0
       },
       {
-        "security": "TIERAMET",
-        "close": 208.3,
-        "changePct": 19.99,
-        "rangePct": 18.24,
-        "tradeValue": 130709756.0
+        "security": "SBC",
+        "close": 65.19,
+        "changePct": -16.84,
+        "rangePct": 24.24,
+        "tradeValue": 2943397141.0
       },
       {
-        "security": "SHYAMTEL",
-        "close": 10.93,
-        "changePct": -2.76,
-        "rangePct": 17.66,
-        "tradeValue": 66739.0
+        "security": "BLUECLOUDS",
+        "close": 11.72,
+        "changePct": -9.71,
+        "rangePct": 23.55,
+        "tradeValue": 74325451.0
       },
       {
-        "security": "JAIPURKURT",
-        "close": 18.78,
-        "changePct": -5.39,
-        "rangePct": 17.63,
-        "tradeValue": 4181885.0
+        "security": "DISHTV",
+        "close": 1.6,
+        "changePct": -1.84,
+        "rangePct": 22.5,
+        "tradeValue": 3355042.0
       },
       {
-        "security": "ARCHIDPLY",
-        "close": 69.86,
-        "changePct": -7.32,
-        "rangePct": 17.54,
-        "tradeValue": 2648025.0
+        "security": "ADDIND",
+        "close": 59.76,
+        "changePct": -10.11,
+        "rangePct": 21.72,
+        "tradeValue": 2626160.0
       },
       {
-        "security": "WELINV",
-        "close": 1965.0,
-        "changePct": -3.16,
-        "rangePct": 16.99,
-        "tradeValue": 50393.0
+        "security": "SHIVAUM",
+        "close": 270.35,
+        "changePct": -9.99,
+        "rangePct": 21.14,
+        "tradeValue": 5308050.0
       },
       {
-        "security": "DHARAN",
-        "close": 0.06,
-        "changePct": 0.0,
-        "rangePct": 16.67,
-        "tradeValue": 1004492.0
-      },
-      {
-        "security": "1015SCL28",
-        "close": 691.1,
-        "changePct": 19.98,
-        "rangePct": 16.65,
-        "tradeValue": 104817.0
-      },
-      {
-        "security": "NRAIL",
-        "close": 764.5,
-        "changePct": 8.52,
-        "rangePct": 16.12,
-        "tradeValue": 499281803.0
-      },
-      {
-        "security": "SKYWAYS",
-        "close": 123.87,
-        "changePct": 13.06,
-        "rangePct": 15.81,
-        "tradeValue": 8172359396.0
+        "security": "DPEL",
+        "close": 529.25,
+        "changePct": -13.98,
+        "rangePct": 20.26,
+        "tradeValue": 96214375.0
       },
       {
         "security": "LADDERUP",
-        "close": 42.1,
-        "changePct": -1.17,
-        "rangePct": 15.8,
-        "tradeValue": 19363.0
+        "close": 39.28,
+        "changePct": -6.7,
+        "rangePct": 20.19,
+        "tradeValue": 51888.0
       },
       {
-        "security": "BAJAJHCARE",
-        "close": 543.45,
-        "changePct": 12.01,
-        "rangePct": 15.49,
-        "tradeValue": 12464391283.0
+        "security": "ASTAR",
+        "close": 611.15,
+        "changePct": 2.64,
+        "rangePct": 20.04,
+        "tradeValue": 492468.0
       },
       {
-        "security": "MASKINVEST",
-        "close": 167.07,
-        "changePct": 20.0,
-        "rangePct": 15.01,
-        "tradeValue": 2570042.0
+        "security": "KEEPLEARN",
+        "close": 1.37,
+        "changePct": 3.01,
+        "rangePct": 19.71,
+        "tradeValue": 103734.0
       },
       {
-        "security": "SCPL",
-        "close": 929.35,
-        "changePct": 13.86,
-        "rangePct": 14.96,
-        "tradeValue": 1094974626.0
+        "security": "ONIDA",
+        "close": 16.97,
+        "changePct": -13.46,
+        "rangePct": 19.39,
+        "tradeValue": 53531976.0
+      },
+      {
+        "security": "GYFTR",
+        "close": 180.33,
+        "changePct": -5.6,
+        "rangePct": 19.16,
+        "tradeValue": 242545568.0
+      },
+      {
+        "security": "BHARATWIRE",
+        "close": 119.43,
+        "changePct": -10.26,
+        "rangePct": 19.13,
+        "tradeValue": 112166781.0
+      },
+      {
+        "security": "ARROWGREEN",
+        "close": 694.0,
+        "changePct": 0.97,
+        "rangePct": 18.86,
+        "tradeValue": 10301706643.0
       }
     ]
   },
@@ -2687,14 +3017,14 @@
       ">10%"
     ],
     "values": [
-      11,
-      82,
-      542,
-      1709,
-      1008,
-      346,
-      67,
-      20
+      25,
+      270,
+      1269,
+      1432,
+      575,
+      187,
+      29,
+      14
     ]
   },
   "fineDistribution": {
@@ -2717,708 +3047,708 @@
       ">15%"
     ],
     "values": [
-      5,
-      6,
-      34,
-      48,
-      274,
-      268,
-      563,
-      1146,
-      711,
-      297,
-      150,
-      196,
-      42,
-      25,
-      8,
-      12
+      13,
+      12,
+      64,
+      206,
+      735,
+      534,
+      604,
+      828,
+      412,
+      163,
+      73,
+      114,
+      17,
+      12,
+      7,
+      7
     ]
   },
   "topGainers": [
     {
       "security": "CAMLIN-RE1",
-      "prevClose": 0.02,
-      "close": 0.03,
-      "changePct": 50.0,
-      "tradeValue": 519.0
+      "prevClose": 0.03,
+      "close": 0.04,
+      "changePct": 33.33,
+      "tradeValue": 600.0
     },
     {
-      "security": "TIJARIA",
-      "prevClose": 5.2,
-      "close": 6.24,
+      "security": "SHEMAROO",
+      "prevClose": 64.96,
+      "close": 77.95,
       "changePct": 20.0,
-      "tradeValue": 4469642.0
+      "tradeValue": 5780881.0
     },
     {
-      "security": "1075WCA29",
-      "prevClose": 5185.0,
-      "close": 6222.0,
-      "changePct": 20.0,
-      "tradeValue": 31110.0
+      "security": "HBSL",
+      "prevClose": 40.04,
+      "close": 48.04,
+      "changePct": 19.98,
+      "tradeValue": 957149.0
     },
     {
-      "security": "879SCL30",
-      "prevClose": 76000.01,
-      "close": 91200.0,
-      "changePct": 20.0,
-      "tradeValue": 91200.0
+      "security": "UJINPHARMA",
+      "prevClose": 170.68,
+      "close": 203.66,
+      "changePct": 19.32,
+      "tradeValue": 13870825060.0
+    },
+    {
+      "security": "980SCL33",
+      "prevClose": 978.0,
+      "close": 1155.0,
+      "changePct": 18.1,
+      "tradeValue": 337260.0
     },
     {
       "security": "MASKINVEST",
-      "prevClose": 139.23,
-      "close": 167.07,
-      "changePct": 20.0,
-      "tradeValue": 2570042.0
-    },
-    {
-      "security": "TIERAMET",
-      "prevClose": 173.6,
-      "close": 208.3,
-      "changePct": 19.99,
-      "tradeValue": 130709756.0
+      "prevClose": 167.07,
+      "close": 195.03,
+      "changePct": 16.74,
+      "tradeValue": 23292205.0
     },
     {
       "security": "1015SCL28",
-      "prevClose": 576.0,
-      "close": 691.1,
-      "changePct": 19.98,
-      "tradeValue": 104817.0
+      "prevClose": 691.1,
+      "close": 800.0,
+      "changePct": 15.76,
+      "tradeValue": 4800.0
     },
     {
-      "security": "MANIKA",
-      "prevClose": 40.47,
-      "close": 48.31,
-      "changePct": 19.37,
-      "tradeValue": 171488942.0
+      "security": "NDLVENTURE",
+      "prevClose": 111.2,
+      "close": 126.17,
+      "changePct": 13.46,
+      "tradeValue": 34374029.0
     },
     {
-      "security": "888SCL25E",
-      "prevClose": 800.0,
-      "close": 945.0,
-      "changePct": 18.12,
-      "tradeValue": 1890.0
+      "security": "KEN",
+      "prevClose": 53.45,
+      "close": 59.45,
+      "changePct": 11.23,
+      "tradeValue": 6560280.0
     },
     {
-      "security": "MARC",
-      "prevClose": 98.8,
-      "close": 115.0,
-      "changePct": 16.4,
-      "tradeValue": 2401740.0
-    },
-    {
-      "security": "CUDML",
-      "prevClose": 82.95,
-      "close": 96.0,
-      "changePct": 15.73,
-      "tradeValue": 7817150.0
-    },
-    {
-      "security": "WHITEFORCE",
-      "prevClose": 26.0,
-      "close": 30.0,
-      "changePct": 15.38,
-      "tradeValue": 709600.0
-    },
-    {
-      "security": "SCPL",
-      "prevClose": 816.25,
-      "close": 929.35,
-      "changePct": 13.86,
-      "tradeValue": 1094974626.0
-    },
-    {
-      "security": "SKYWAYS",
-      "prevClose": 109.56,
-      "close": 123.87,
-      "changePct": 13.06,
-      "tradeValue": 8172359396.0
-    },
-    {
-      "security": "VMSTMT",
-      "prevClose": 35.49,
-      "close": 39.96,
-      "changePct": 12.6,
-      "tradeValue": 15268907.0
-    },
-    {
-      "security": "SYNCOMF",
-      "prevClose": 28.62,
-      "close": 32.21,
-      "changePct": 12.54,
-      "tradeValue": 6884582533.0
+      "security": "ISHAN",
+      "prevClose": 0.45,
+      "close": 0.5,
+      "changePct": 11.11,
+      "tradeValue": 139200.0
     },
     {
       "security": "WCART-RE",
-      "prevClose": 0.4,
-      "close": 0.45,
-      "changePct": 12.5,
-      "tradeValue": 1488.0
+      "prevClose": 0.45,
+      "close": 0.5,
+      "changePct": 11.11,
+      "tradeValue": 1805.0
     },
     {
-      "security": "BAJAJHCARE",
-      "prevClose": 485.2,
-      "close": 543.45,
-      "changePct": 12.01,
-      "tradeValue": 12464391283.0
+      "security": "1075SCL33A",
+      "prevClose": 984.0,
+      "close": 1092.0,
+      "changePct": 10.98,
+      "tradeValue": 6552.0
     },
     {
-      "security": "PROPEQUITY",
-      "prevClose": 211.75,
-      "close": 235.6,
-      "changePct": 11.26,
-      "tradeValue": 2968920.0
+      "security": "MPIMANIPAL",
+      "prevClose": 270.75,
+      "close": 299.3,
+      "changePct": 10.54,
+      "tradeValue": 7880849084.0
     },
     {
-      "security": "PARAMATRIX",
-      "prevClose": 55.0,
-      "close": 61.0,
-      "changePct": 10.91,
-      "tradeValue": 1171200.0
+      "security": "RBZJEWEL",
+      "prevClose": 150.33,
+      "close": 165.48,
+      "changePct": 10.08,
+      "tradeValue": 107071584.0
     },
     {
-      "security": "SHALPAINTS",
-      "prevClose": 115.52,
-      "close": 127.06,
+      "security": "DKEGL",
+      "prevClose": 67.1,
+      "close": 73.8,
       "changePct": 9.99,
-      "tradeValue": 1560079261.0
-    },
-    {
-      "security": "BIRLAPREC",
-      "prevClose": 53.26,
-      "close": 58.58,
-      "changePct": 9.99,
-      "tradeValue": 28370016.0
-    },
-    {
-      "security": "MOTISONS",
-      "prevClose": 7.11,
-      "close": 7.82,
-      "changePct": 9.99,
-      "tradeValue": 331582080.0
+      "tradeValue": 110700.0
     },
     {
       "security": "AIRPRO",
-      "prevClose": 62.15,
-      "close": 68.35,
-      "changePct": 9.98,
-      "tradeValue": 3638100.0
+      "prevClose": 68.35,
+      "close": 75.15,
+      "changePct": 9.95,
+      "tradeValue": 1512960.0
     },
     {
       "security": "ANMOL",
-      "prevClose": 10.25,
-      "close": 11.27,
-      "changePct": 9.95,
-      "tradeValue": 775511.0
+      "prevClose": 11.27,
+      "close": 12.39,
+      "changePct": 9.94,
+      "tradeValue": 1832405.0
+    },
+    {
+      "security": "IEML",
+      "prevClose": 24.15,
+      "close": 26.55,
+      "changePct": 9.94,
+      "tradeValue": 26643000.0
+    },
+    {
+      "security": "TIJARIA",
+      "prevClose": 6.24,
+      "close": 6.86,
+      "changePct": 9.94,
+      "tradeValue": 1375066.0
+    },
+    {
+      "security": "VINOD",
+      "prevClose": 20.25,
+      "close": 22.25,
+      "changePct": 9.88,
+      "tradeValue": 1140960.0
+    },
+    {
+      "security": "AXISCADES",
+      "prevClose": 1702.0,
+      "close": 1862.7,
+      "changePct": 9.44,
+      "tradeValue": 4447481151.0
+    },
+    {
+      "security": "EEPL",
+      "prevClose": 97.0,
+      "close": 105.0,
+      "changePct": 8.25,
+      "tradeValue": 1007100.0
+    },
+    {
+      "security": "TIERAMET",
+      "prevClose": 208.3,
+      "close": 225.4,
+      "changePct": 8.21,
+      "tradeValue": 231332761.0
+    },
+    {
+      "security": "RNPL",
+      "prevClose": 54.1,
+      "close": 58.3,
+      "changePct": 7.76,
+      "tradeValue": 69960.0
+    },
+    {
+      "security": "CPPLUS",
+      "prevClose": 4401.0,
+      "close": 4720.5,
+      "changePct": 7.26,
+      "tradeValue": 6929429382.0
     }
   ],
   "topLosers": [
     {
-      "security": "ECOFUEL",
-      "prevClose": 108.0,
-      "close": 85.5,
-      "changePct": -20.83,
-      "tradeValue": 37492320.0
+      "security": "PATANJALI",
+      "prevClose": 297.0,
+      "close": 228.45,
+      "changePct": -23.08,
+      "tradeValue": 20156498205.0
     },
     {
-      "security": "GCSL",
-      "prevClose": 703.05,
-      "close": 562.45,
+      "security": "CUPID",
+      "prevClose": 379.3,
+      "close": 292.05,
+      "changePct": -23.0,
+      "tradeValue": 26085833849.0
+    },
+    {
+      "security": "1050SCL30",
+      "prevClose": 899.8,
+      "close": 718.0,
+      "changePct": -20.2,
+      "tradeValue": 35900.0
+    },
+    {
+      "security": "1015SCL28B",
+      "prevClose": 829.92,
+      "close": 663.94,
       "changePct": -20.0,
-      "tradeValue": 598480108.0
+      "tradeValue": 248978.0
     },
     {
-      "security": "ONEPOINT",
-      "prevClose": 75.92,
-      "close": 61.52,
-      "changePct": -18.97,
-      "tradeValue": 2279792440.0
+      "security": "AONESTEELS",
+      "prevClose": 482.15,
+      "close": 385.75,
+      "changePct": -19.99,
+      "tradeValue": 940980549.0
     },
     {
-      "security": "CYIENTDLM",
-      "prevClose": 745.0,
-      "close": 620.4,
-      "changePct": -16.72,
-      "tradeValue": 4897153465.0
+      "security": "TFCILTD",
+      "prevClose": 155.66,
+      "close": 124.87,
+      "changePct": -19.78,
+      "tradeValue": 1686680547.0
     },
     {
-      "security": "ROCKPP",
-      "prevClose": 42.0,
-      "close": 35.5,
-      "changePct": -15.48,
-      "tradeValue": 426000.0
+      "security": "TECHNOCRAF",
+      "prevClose": 494.1,
+      "close": 397.7,
+      "changePct": -19.51,
+      "tradeValue": 932643264.0
     },
     {
-      "security": "965SCL25C",
-      "prevClose": 232.15,
-      "close": 202.11,
-      "changePct": -12.94,
-      "tradeValue": 404.0
+      "security": "JSLL",
+      "prevClose": 274.5,
+      "close": 221.4,
+      "changePct": -19.34,
+      "tradeValue": 1014518489.0
     },
     {
-      "security": "HIMALAYAN",
-      "prevClose": 56.0,
-      "close": 49.8,
-      "changePct": -11.07,
-      "tradeValue": 1833420.0
+      "security": "MPIMANIPAL",
+      "prevClose": 339.0,
+      "close": 274.15,
+      "changePct": -19.13,
+      "tradeValue": 2467350000.0
     },
     {
-      "security": "ALCODIS",
-      "prevClose": 59.95,
-      "close": 53.95,
-      "changePct": -10.01,
-      "tradeValue": 1059812.0
+      "security": "PANORAMA",
+      "prevClose": 55.59,
+      "close": 45.39,
+      "changePct": -18.35,
+      "tradeValue": 84976099.0
     },
     {
-      "security": "SHREEJISPG",
-      "prevClose": 844.5,
-      "close": 760.05,
+      "security": "SBC",
+      "prevClose": 78.39,
+      "close": 65.19,
+      "changePct": -16.84,
+      "tradeValue": 2943397141.0
+    },
+    {
+      "security": "BLSPOLY",
+      "prevClose": 264.0,
+      "close": 220.95,
+      "changePct": -16.31,
+      "tradeValue": 1518559329.0
+    },
+    {
+      "security": "980SCL33D",
+      "prevClose": 799.0,
+      "close": 670.3,
+      "changePct": -16.11,
+      "tradeValue": 670.0
+    },
+    {
+      "security": "DPEL",
+      "prevClose": 615.25,
+      "close": 529.25,
+      "changePct": -13.98,
+      "tradeValue": 96214375.0
+    },
+    {
+      "security": "ONIDA",
+      "prevClose": 19.61,
+      "close": 16.97,
+      "changePct": -13.46,
+      "tradeValue": 53531976.0
+    },
+    {
+      "security": "MANIKA",
+      "prevClose": 48.31,
+      "close": 42.55,
+      "changePct": -11.92,
+      "tradeValue": 44204461.0
+    },
+    {
+      "security": "ICELCO",
+      "prevClose": 91.4,
+      "close": 80.75,
+      "changePct": -11.65,
+      "tradeValue": 20338080.0
+    },
+    {
+      "security": "PLAZACABLE",
+      "prevClose": 44.78,
+      "close": 39.8,
+      "changePct": -11.12,
+      "tradeValue": 4895371.0
+    },
+    {
+      "security": "UNITEDPOLY",
+      "prevClose": 57.87,
+      "close": 51.6,
+      "changePct": -10.83,
+      "tradeValue": 17324074.0
+    },
+    {
+      "security": "ROYALARC",
+      "prevClose": 157.0,
+      "close": 140.0,
+      "changePct": -10.83,
+      "tradeValue": 1903860.0
+    },
+    {
+      "security": "GOODLUCK",
+      "prevClose": 509.25,
+      "close": 455.25,
+      "changePct": -10.6,
+      "tradeValue": 410016061.0
+    },
+    {
+      "security": "NORBTEAEXP",
+      "prevClose": 52.88,
+      "close": 47.36,
+      "changePct": -10.44,
+      "tradeValue": 321360.0
+    },
+    {
+      "security": "BHARATWIRE",
+      "prevClose": 133.08,
+      "close": 119.43,
+      "changePct": -10.26,
+      "tradeValue": 112166781.0
+    },
+    {
+      "security": "ADDIND",
+      "prevClose": 66.48,
+      "close": 59.76,
+      "changePct": -10.11,
+      "tradeValue": 2626160.0
+    },
+    {
+      "security": "HUBTOWN",
+      "prevClose": 141.9,
+      "close": 127.71,
       "changePct": -10.0,
-      "tradeValue": 3227388320.0
-    },
-    {
-      "security": "HOACFOODS",
-      "prevClose": 730.0,
-      "close": 657.0,
-      "changePct": -10.0,
-      "tradeValue": 8981650.0
-    },
-    {
-      "security": "SAICAPI",
-      "prevClose": 195.3,
-      "close": 175.77,
-      "changePct": -10.0,
-      "tradeValue": 535571.0
-    },
-    {
-      "security": "COMSYN",
-      "prevClose": 127.55,
-      "close": 114.8,
-      "changePct": -10.0,
-      "tradeValue": 17538111.0
-    },
-    {
-      "security": "AGIIL",
-      "prevClose": 198.6,
-      "close": 178.75,
-      "changePct": -9.99,
-      "tradeValue": 32360721.0
-    },
-    {
-      "security": "AEROPLANE",
-      "prevClose": 236.54,
-      "close": 212.91,
-      "changePct": -9.99,
-      "tradeValue": 358972731.0
-    },
-    {
-      "security": "PAPADMALJI",
-      "prevClose": 39.05,
-      "close": 35.15,
-      "changePct": -9.99,
-      "tradeValue": 396400.0
-    },
-    {
-      "security": "GENCON",
-      "prevClose": 15.42,
-      "close": 13.88,
-      "changePct": -9.99,
-      "tradeValue": 14878379.0
-    },
-    {
-      "security": "RATNAVEER",
-      "prevClose": 266.85,
-      "close": 240.2,
-      "changePct": -9.99,
-      "tradeValue": 79200185.0
-    },
-    {
-      "security": "SUNSHINE",
-      "prevClose": 300.45,
-      "close": 270.45,
-      "changePct": -9.99,
-      "tradeValue": 8749598.0
-    },
-    {
-      "security": "STYLEBAAZA",
-      "prevClose": 630.4,
-      "close": 567.7,
-      "changePct": -9.95,
-      "tradeValue": 2209940541.0
-    },
-    {
-      "security": "ACEVECTOR",
-      "prevClose": 17.12,
-      "close": 15.42,
-      "changePct": -9.93,
-      "tradeValue": 138236202.0
-    },
-    {
-      "security": "LAHOTIOV",
-      "prevClose": 35.77,
-      "close": 32.27,
-      "changePct": -9.78,
-      "tradeValue": 286866.0
-    },
-    {
-      "security": "KCK",
-      "prevClose": 9.75,
-      "close": 8.8,
-      "changePct": -9.74,
-      "tradeValue": 3545125.0
-    },
-    {
-      "security": "DIFFNKG",
-      "prevClose": 499.25,
-      "close": 452.2,
-      "changePct": -9.42,
-      "tradeValue": 338714324.0
-    },
-    {
-      "security": "IEML",
-      "prevClose": 26.65,
-      "close": 24.15,
-      "changePct": -9.38,
-      "tradeValue": 4609700.0
-    },
-    {
-      "security": "ATCENERGY",
-      "prevClose": 15.05,
-      "close": 13.7,
-      "changePct": -8.97,
-      "tradeValue": 674100.0
+      "tradeValue": 1340146322.0
     }
   ],
   "mostTradedByValue": [
     {
-      "security": "HDFCBANK",
-      "close": 850.75,
-      "changePct": -0.79,
-      "tradeValue": 20036029137.0,
-      "trades": 265626
-    },
-    {
-      "security": "ICICIBANK",
-      "close": 1642.1,
-      "changePct": -0.24,
-      "tradeValue": 15766013256.0,
-      "trades": 182979
-    },
-    {
-      "security": "CUPID",
-      "close": 379.3,
-      "changePct": 1.51,
-      "tradeValue": 13616453689.0,
-      "trades": 296285
-    },
-    {
-      "security": "BAJAJHCARE",
-      "close": 543.45,
-      "changePct": 12.01,
-      "tradeValue": 12464391283.0,
-      "trades": 434278
-    },
-    {
-      "security": "RELIANCE",
-      "close": 1221.0,
-      "changePct": -0.76,
-      "tradeValue": 12030967712.0,
-      "trades": 178445
-    },
-    {
-      "security": "PREMEXPLN",
-      "close": 574.55,
-      "changePct": 6.72,
-      "tradeValue": 11127084797.0,
-      "trades": 294398
+      "security": "DIXON",
+      "close": 11400.0,
+      "changePct": -5.94,
+      "tradeValue": 47422613299.0,
+      "trades": 366516
     },
     {
       "security": "DIVISLAB",
-      "close": 13253.0,
-      "changePct": 2.31,
-      "tradeValue": 10690689727.0,
-      "trades": 79269
+      "close": 13290.0,
+      "changePct": 0.28,
+      "tradeValue": 29489491700.0,
+      "trades": 149296
     },
     {
-      "security": "TEGA",
-      "close": 1395.5,
-      "changePct": 4.14,
-      "tradeValue": 9985376152.0,
-      "trades": 253069
+      "security": "CUPID",
+      "close": 292.05,
+      "changePct": -23.0,
+      "tradeValue": 26085833849.0,
+      "trades": 556041
     },
     {
-      "security": "PRISMOYO",
-      "close": 16.11,
-      "changePct": -4.33,
-      "tradeValue": 9681016796.0,
-      "trades": 293366
-    },
-    {
-      "security": "HAL",
-      "close": 5452.0,
-      "changePct": -3.42,
-      "tradeValue": 8435533854.0,
-      "trades": 101952
-    },
-    {
-      "security": "SKYWAYS",
-      "close": 123.87,
-      "changePct": 13.06,
-      "tradeValue": 8172359396.0,
-      "trades": 318579
+      "security": "RELIANCE",
+      "close": 1220.7,
+      "changePct": -0.02,
+      "tradeValue": 25329686483.0,
+      "trades": 170457
     },
     {
       "security": "BSE",
-      "close": 4232.7,
-      "changePct": 0.24,
-      "tradeValue": 8043184065.0,
-      "trades": 107377
+      "close": 3966.0,
+      "changePct": -6.3,
+      "tradeValue": 24154663371.0,
+      "trades": 227476
     },
     {
-      "security": "BHARTIARTL",
-      "close": 1954.0,
-      "changePct": 0.39,
-      "tradeValue": 7550150664.0,
-      "trades": 95700
+      "security": "LAURUSLABS",
+      "close": 2631.3,
+      "changePct": -8.37,
+      "tradeValue": 21773622256.0,
+      "trades": 288857
     },
     {
-      "security": "BOSCHLTD",
-      "close": 2800.0,
-      "changePct": 1.27,
-      "tradeValue": 7512494870.0,
-      "trades": 76506
+      "security": "PATANJALI",
+      "close": 228.45,
+      "changePct": -23.08,
+      "tradeValue": 20156498205.0,
+      "trades": 348487
     },
     {
-      "security": "SBIN",
-      "close": 1085.1,
-      "changePct": -1.52,
-      "tradeValue": 7352949873.0,
-      "trades": 149959
+      "security": "HDFCBANK",
+      "close": 831.8,
+      "changePct": -2.23,
+      "tradeValue": 20002782731.0,
+      "trades": 247747
+    },
+    {
+      "security": "BAJFINANCE",
+      "close": 1115.4,
+      "changePct": 2.3,
+      "tradeValue": 14724897826.0,
+      "trades": 142309
+    },
+    {
+      "security": "ICICIBANK",
+      "close": 1612.0,
+      "changePct": -1.83,
+      "tradeValue": 14650282364.0,
+      "trades": 157944
+    },
+    {
+      "security": "INDHOTEL",
+      "close": 907.0,
+      "changePct": -0.44,
+      "tradeValue": 14457918654.0,
+      "trades": 152652
+    },
+    {
+      "security": "UJINPHARMA",
+      "close": 203.66,
+      "changePct": 19.32,
+      "tradeValue": 13870825060.0,
+      "trades": 489762
     },
     {
       "security": "ETERNAL",
-      "close": 412.35,
-      "changePct": 0.05,
-      "tradeValue": 7340145438.0,
-      "trades": 117479
+      "close": 413.5,
+      "changePct": 0.28,
+      "tradeValue": 12504871485.0,
+      "trades": 147034
     },
     {
-      "security": "EMAMILTD",
-      "close": 432.8,
-      "changePct": 6.29,
-      "tradeValue": 7231427118.0,
-      "trades": 232830
+      "security": "KOTAKBANK",
+      "close": 506.3,
+      "changePct": -1.88,
+      "tradeValue": 12494105323.0,
+      "trades": 137338
     },
     {
-      "security": "SYNCOMF",
-      "close": 32.21,
-      "changePct": 12.54,
-      "tradeValue": 6884582533.0,
-      "trades": 214668
+      "security": "PAYTM",
+      "close": 1700.0,
+      "changePct": 4.63,
+      "tradeValue": 12293222412.0,
+      "trades": 183384
     },
     {
-      "security": "HSCL",
-      "close": 556.0,
-      "changePct": 1.54,
-      "tradeValue": 6619125098.0,
-      "trades": 203256
+      "security": "LENSKART",
+      "close": 745.0,
+      "changePct": 4.12,
+      "tradeValue": 12131481993.0,
+      "trades": 186936
     },
     {
-      "security": "BEL",
-      "close": 400.0,
-      "changePct": -3.33,
-      "tradeValue": 6503703195.0,
-      "trades": 164824
+      "security": "KAYNES",
+      "close": 2328.0,
+      "changePct": -9.94,
+      "tradeValue": 11534373580.0,
+      "trades": 244868
     },
     {
-      "security": "OLAELEC",
-      "close": 28.92,
-      "changePct": 2.88,
-      "tradeValue": 6422249704.0,
-      "trades": 234441
+      "security": "MCX",
+      "close": 3809.8,
+      "changePct": -1.53,
+      "tradeValue": 10795960191.0,
+      "trades": 168909
     },
     {
-      "security": "YESBANK",
-      "close": 21.21,
-      "changePct": 0.05,
-      "tradeValue": 6379262744.0,
-      "trades": 529107
+      "security": "ARROWGREEN",
+      "close": 694.0,
+      "changePct": 0.97,
+      "tradeValue": 10301706643.0,
+      "trades": 304620
     },
     {
-      "security": "AXISBANK",
-      "close": 1394.9,
-      "changePct": 0.06,
-      "tradeValue": 6351181294.0,
-      "trades": 236987
+      "security": "IDEA",
+      "close": 9.97,
+      "changePct": -5.41,
+      "tradeValue": 10130832308.0,
+      "trades": 683135
     },
     {
-      "security": "HUBTOWN",
-      "close": 141.9,
-      "changePct": -1.14,
-      "tradeValue": 6272404462.0,
-      "trades": 146959
+      "security": "PHOENIXLTD",
+      "close": 2402.3,
+      "changePct": 1.67,
+      "tradeValue": 10032372945.0,
+      "trades": 126156
+    },
+    {
+      "security": "SDE",
+      "close": 97.11,
+      "changePct": -0.91,
+      "tradeValue": 9911278636.0,
+      "trades": 343071
+    },
+    {
+      "security": "POWERINDIA",
+      "close": 28910.0,
+      "changePct": -5.52,
+      "tradeValue": 9405027200.0,
+      "trades": 59422
     },
     {
       "security": "SUNPHARMA",
-      "close": 2167.5,
-      "changePct": 0.86,
-      "tradeValue": 6192976078.0,
-      "trades": 120335
+      "close": 2206.2,
+      "changePct": 1.79,
+      "tradeValue": 9261415981.0,
+      "trades": 102400
+    },
+    {
+      "security": "FLUOROCHEM",
+      "close": 5605.5,
+      "changePct": 6.69,
+      "tradeValue": 9124066069.0,
+      "trades": 157932
     }
   ],
   "mostTradedByQty": [
     {
-      "security": "PRISMOYO",
-      "close": 16.11,
-      "changePct": -4.33,
-      "tradeQty": 582700095
-    },
-    {
-      "security": "YESBANK",
-      "close": 21.21,
-      "changePct": 0.05,
-      "tradeQty": 302793478
-    },
-    {
       "security": "IDEA",
-      "close": 10.54,
-      "changePct": -1.86,
-      "tradeQty": 280224840
+      "close": 9.97,
+      "changePct": -5.41,
+      "tradeQty": 1010004824
     },
     {
-      "security": "OLAELEC",
-      "close": 28.92,
-      "changePct": 2.88,
-      "tradeQty": 217867440
-    },
-    {
-      "security": "SYNCOMF",
-      "close": 32.21,
-      "changePct": 12.54,
-      "tradeQty": 216733670
+      "security": "PRISMOYO",
+      "close": 16.4,
+      "changePct": 1.8,
+      "tradeQty": 501534947
     },
     {
       "security": "PCJEWELLER",
-      "close": 12.9,
-      "changePct": -0.23,
-      "tradeQty": 154755695
+      "close": 11.99,
+      "changePct": -7.05,
+      "tradeQty": 347404372
     },
     {
-      "security": "MONEYVIEW",
-      "close": 44.68,
-      "changePct": 5.1,
-      "tradeQty": 99845855
+      "security": "YESBANK",
+      "close": 22.02,
+      "changePct": 3.82,
+      "tradeQty": 342169370
     },
     {
-      "security": "JPPOWER",
-      "close": 10.92,
-      "changePct": -1.18,
-      "tradeQty": 84297085
+      "security": "SDE",
+      "close": 97.11,
+      "changePct": -0.91,
+      "tradeQty": 100379349
     },
     {
-      "security": "INOXWIND",
-      "close": 49.5,
-      "changePct": -8.16,
-      "tradeQty": 74521922
-    },
-    {
-      "security": "SKYWAYS",
-      "close": 123.87,
-      "changePct": 13.06,
-      "tradeQty": 66849564
-    },
-    {
-      "security": "HCC",
-      "close": 14.27,
-      "changePct": 0.0,
-      "tradeQty": 56317649
-    },
-    {
-      "security": "HUBTOWN",
-      "close": 141.9,
-      "changePct": -1.14,
-      "tradeQty": 45920331
-    },
-    {
-      "security": "SUZLON",
-      "close": 32.0,
-      "changePct": -0.62,
-      "tradeQty": 43997022
-    },
-    {
-      "security": "MOTISONS",
-      "close": 7.82,
-      "changePct": 9.99,
-      "tradeQty": 43542829
-    },
-    {
-      "security": "BANDHANBNK",
-      "close": 145.12,
-      "changePct": -3.57,
-      "tradeQty": 35355842
+      "security": "IDFCFIRSTB",
+      "close": 80.77,
+      "changePct": 1.85,
+      "tradeQty": 85616132
     },
     {
       "security": "CUPID",
-      "close": 379.3,
-      "changePct": 1.51,
-      "tradeQty": 34779784
+      "close": 292.05,
+      "changePct": -23.0,
+      "tradeQty": 85259740
     },
     {
-      "security": "ONEPOINT",
-      "close": 61.52,
-      "changePct": -18.97,
-      "tradeQty": 34575195
+      "security": "PATANJALI",
+      "close": 228.45,
+      "changePct": -23.08,
+      "tradeQty": 83898825
     },
     {
-      "security": "SAIL",
-      "close": 150.6,
-      "changePct": 0.53,
-      "tradeQty": 30362118
-    },
-    {
-      "security": "SAGILITY",
-      "close": 40.06,
-      "changePct": 0.15,
-      "tradeQty": 28395927
-    },
-    {
-      "security": "ASHOKLEY",
-      "close": 134.25,
-      "changePct": -3.35,
-      "tradeQty": 26829100
-    },
-    {
-      "security": "TATAGOLD",
-      "close": 12.08,
-      "changePct": 0.33,
-      "tradeQty": 26238762
-    },
-    {
-      "security": "TATSILV",
-      "close": 14.51,
-      "changePct": 1.97,
-      "tradeQty": 26175094
+      "security": "UJINPHARMA",
+      "close": 203.66,
+      "changePct": 19.32,
+      "tradeQty": 71962648
     },
     {
       "security": "GTLINFRA",
-      "close": 0.97,
-      "changePct": 0.0,
-      "tradeQty": 25469591
+      "close": 0.94,
+      "changePct": -3.09,
+      "tradeQty": 60059481
     },
     {
-      "security": "HUDCO",
-      "close": 153.96,
-      "changePct": 5.63,
-      "tradeQty": 25439568
+      "security": "SUZLON",
+      "close": 30.48,
+      "changePct": -4.75,
+      "tradeQty": 58868935
     },
     {
-      "security": "VEDPOWER",
-      "close": 32.59,
-      "changePct": 4.82,
-      "tradeQty": 25401162
+      "security": "OLAELEC",
+      "close": 27.24,
+      "changePct": -5.81,
+      "tradeQty": 58528852
+    },
+    {
+      "security": "JPPOWER",
+      "close": 10.28,
+      "changePct": -5.86,
+      "tradeQty": 52391699
+    },
+    {
+      "security": "SAIL",
+      "close": 140.5,
+      "changePct": -6.71,
+      "tradeQty": 51631221
+    },
+    {
+      "security": "INOXWIND",
+      "close": 46.46,
+      "changePct": -6.14,
+      "tradeQty": 48366748
+    },
+    {
+      "security": "SBC",
+      "close": 65.19,
+      "changePct": -16.84,
+      "tradeQty": 44311920
+    },
+    {
+      "security": "TATAGOLD",
+      "close": 11.92,
+      "changePct": -1.32,
+      "tradeQty": 44026759
+    },
+    {
+      "security": "MOTISONS",
+      "close": 7.52,
+      "changePct": -3.84,
+      "tradeQty": 43631181
+    },
+    {
+      "security": "SYNCOMF",
+      "close": 30.23,
+      "changePct": -6.15,
+      "tradeQty": 41239105
+    },
+    {
+      "security": "TATSILV",
+      "close": 14.05,
+      "changePct": -3.17,
+      "tradeQty": 38717107
+    },
+    {
+      "security": "ADANIPOWER",
+      "close": 181.1,
+      "changePct": -3.1,
+      "tradeQty": 38304606
+    },
+    {
+      "security": "NMDC",
+      "close": 62.56,
+      "changePct": -3.53,
+      "tradeQty": 37966007
+    },
+    {
+      "security": "TATASTEEL",
+      "close": 155.07,
+      "changePct": -1.82,
+      "tradeQty": 37506533
+    },
+    {
+      "security": "MONEYVIEW",
+      "close": 40.95,
+      "changePct": -8.35,
+      "tradeQty": 36894950
+    },
+    {
+      "security": "ASHOKLEY",
+      "close": 130.9,
+      "changePct": -2.5,
+      "tradeQty": 36871161
     }
   ],
   "near52High": [],
   "near52Low": [],
-  "date": "29 Dec 2026"
+  "date": "30 Dec 2026"
 }
